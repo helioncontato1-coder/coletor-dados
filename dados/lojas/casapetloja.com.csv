@@ -1,4 +1,5 @@
 id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,tags,link
+15562060366141,Brinquedo Pet Esquilinho em Movimento,,249.9,249.9,21.5,1,True,2026-11-30,"esquilo, pula",https://casapetloja.com/products/brinquedo-pet-esquilinho-em-movimento
 4447043092531,Coleira Gravata Borboleta com Guia Carlot,Coleiras e Guias Pet,249.9,249.9,339.9,25,True,2020-02-11,,https://casapetloja.com/products/coleira-gravata-borboleta-com-guia-carlot
 15538648351037,Vestido pet Biscoitinho,,169.9,169.9,219.9,5,True,2026-11-22,,https://casapetloja.com/products/vestido-pet-biscoitinho
 15542304932157,Macacão Anti-sujeira Pet Loufy,,199.9,199.9,279.9,4,True,2026-11-23,,https://casapetloja.com/products/macacao-anti-sujeira-pet-loufy
@@ -196,7 +197,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 10057302507837,Macacão Capa De Chuva Pet Hoodie,,219.9,349.9,429.9,22,True,2025-09-10,"dino, dinossauro",https://casapetloja.com/products/macacao-capa-de-chuva-pet-hoodie-copia
 10052603478333,Colete Salva-vidas Pet Auquático,,249.9,299.9,359.9,24,True,2025-09-08,,https://casapetloja.com/products/colete-salva-vidas-pet-auquatico
 10052603019581,Cama Pet Elevada FreshUp,,399.9,799.9,879.9,5,True,2025-09-08,"fresh, Rede",https://casapetloja.com/products/cama-pet-elevada-freshup
-10050392195389,Fraldinha Pet Reutilizável Pantis,,139.9,139.9,189.9,15,True,2025-09-05,,https://casapetloja.com/products/fraldinha-pet-reutilizavel-pantis
+10050392195389,Fraldinha Pet Reutilizável Pantis,,129.9,129.9,189.9,15,True,2025-09-05,,https://casapetloja.com/products/fraldinha-pet-reutilizavel-pantis
 10050391933245,Macacão Pet Anti-sujeira Fofis,,199.9,199.9,259.9,5,True,2025-09-05,,https://casapetloja.com/products/macacao-pet-anti-sujeira-fofis
 10050391671101,Macacão Pijaminha Pet Soft Pure,,199.9,199.9,269.9,18,True,2025-09-05,"pijama, Pijamas, pijaminha",https://casapetloja.com/products/pijaminha-pet-soft-pure
 9171786760509,Cama Sofá Pet Beni,,499.9,799.9,879.9,20,True,2024-03-19,,https://casapetloja.com/products/cama-sofa-pet-beni
@@ -521,7 +522,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 9179838808381,E-book - Ensinando seu pet a fazer xixi no local certo,,29.9,29.9,119.9,1,True,2024-03-23,,https://casapetloja.com/products/e-book-ensinando-meu-pet-a-fazer-xixi-no-local-certo
 9174508994877,Coleira & Guia Retrátil Walmond,,499.9,499.9,539.9,15,True,2024-03-21,,https://casapetloja.com/products/coleira-guia-retratil-walmond
 8433995612477,Bota Quentinha Loe,,159.9,159.9,219.9,10,True,2023-07-12,"botinha, sapatinho, sapato, sapatos",https://casapetloja.com/products/bota-quentinha-loe
-9171444138301,Papel Toalha Ultra Absorvente Xixipet - 50 unds,,249.9,249.9,269.9,1,True,2024-03-19,,https://casapetloja.com/products/papel-toalha-ultra-absorvente-xixipet-50-unds
+9171444138301,Papel Toalha Ultra Absorvente Xixipet - 50 unds,,219.9,219.9,269.9,1,True,2024-03-19,,https://casapetloja.com/products/papel-toalha-ultra-absorvente-xixipet-50-unds
 9171129827645,Escada Pet Pacco New,,399.9,529.9,609.9,4,True,2024-03-19,,https://casapetloja.com/products/escada-pet-pacco-new
 9169473110333,Macacão Pet Honeki,,199.9,199.9,279.9,10,True,2024-03-18,,https://casapetloja.com/products/macacao-pet-honeki
 9161994830141,Coleira Peitoral & Guia Hutie,,159.9,159.9,199.9,66,True,2024-03-14,,https://casapetloja.com/products/coleira-peitoral-guia-hutie
@@ -803,7 +804,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 6823198654515,Meia Pet Anti-deslizamento Slides,,299.9,299.9,379.9,8,True,2022-09-21,"calcado, calçados, sapatinho, sapatinhos, sapato, sapatos",https://casapetloja.com/products/meia-pet-anti-deslizamento-slides-4-pcs
 6822123044915,Blusa Reninha Natalina,,149.9,149.9,199.9,10,True,2022-09-20,,https://casapetloja.com/products/blusa-reninha-natalina
 6819420176435,Casaquinho Papai Noel,,189.9,189.9,249.9,5,True,2022-09-14,,https://casapetloja.com/products/casaquinho-papai-noel
-6819422273587,Vestido Merry Christmas,,199.9,199.9,289.9,5,True,2022-09-14,,https://casapetloja.com/products/vestido-merry-christmas
+6819422273587,Vestido Merry Christmas,,199.9,199.9,289.9,5,False,2022-09-14,,https://casapetloja.com/products/vestido-merry-christmas
 6819421519923,Tricot Natalino Laço,,199.9,199.9,289.9,15,True,2022-09-14,,https://casapetloja.com/products/tricot-natalino-laco
 6819416113203,Tricot Pet Boneco de Neve,,189.9,189.9,259.9,5,True,2022-09-14,,https://casapetloja.com/products/tricot-pet-boneco-de-neve
 6819415916595,Vestido Bonequinho de Neve,,139.9,139.9,199.9,5,True,2022-09-14,,https://casapetloja.com/products/vestido-bonequinho-de-neve
