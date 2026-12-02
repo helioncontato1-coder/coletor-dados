@@ -1,54 +1,55 @@
-# Briefing de tendências — 2026-12-01
+# Briefing de tendências — 2026-12-02
 
-Gerado em 2026-12-01 07:03 (Brasília). Modelo: sem IA (só números)
+Gerado em 2026-12-02 13:57 (Brasília). Modelo: sem IA (só números)
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 236
-- pelsbarn.com: esgotou — Headrest Restraint Seatbelt for Extra Safety (True → False)
-- doggos.com.br: preço mudou — Brinquedo Bola Saltitante com LED para Cães (87.0 → 97.0)
-- doggos.com.br: preço mudou — Garrafa Cápsula de Passeio para Cães (77.0 → 87.0)
-- doggos.com.br: preço mudou — Brinquedo Bola Interativa Encantada para Pets (127.0 → 117.0)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cachorro Breatheshield™ - Teal White Purple (29.99 → 31.99)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Beige (True → False)
-- br-sparkpaws.com: voltou ao estoque — Tiger Dog Hoodie (False → True)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 31.99)
-- br-sparkpaws.com: voltou ao estoque — Capa de chuva para cães Breatheshield™ - (False → True)
-- br-sparkpaws.com: voltou ao estoque — Conjunto de arnês Comfort Control No Pull e guia multifuncional - (False → True)
-- br-sparkpaws.com: voltou ao estoque — Conjunto de Coleira Tática para Cachorros - Pastel Icing (False → True)
-- br-sparkpaws.com: voltou ao estoque — Martingale Collar and Multipurpose Leash Set - Pastel Icing (False → True)
-- br-sparkpaws.com: voltou ao estoque — Multipurpose Seatbelt Handsfree Leash & Poop Bag Holder Set - Pastel Icing (False → True)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cachorro Breatheshield™ - Rosa marinho (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Breatheshield™ Dog Raincoat - Neon Orange (29.99 → 31.99)
-- br-sparkpaws.com: voltou ao estoque — Breatheshield™ Dog Raincoat - Neon Orange (False → True)
-- br-sparkpaws.com: preço mudou — Breatheshield™ Dog Raincoat - Purple (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Verde Marrom Castanho (29.99 → 31.99)
-- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Branco limão marinho (29.99 → 31.99)
-- br-sparkpaws.com: esgotou — SPARK Suéter para Cães de Fleece Macio com Zíper - (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Red (True → False)
-- br-sparkpaws.com: esgotou — Conjunto de arnês Comfort Control No Pull e guia multifuncional - (True → False)
-- br-sparkpaws.com: esgotou — Conjunto de Coleira Tática para Cachorros - Lime Wave (True → False)
-- br-sparkpaws.com: esgotou — Martingale Collar and Multipurpose Leash Set - Lime Wave (True → False)
-- br-sparkpaws.com: esgotou — PuffShield Winter Jacket - Green (True → False)
-- br-sparkpaws.com: esgotou — Multipurpose Seatbelt Handsfree Leash & Poop Bag Holder Set - Lime Wave (True → False)
-- estilopata.com: preço mudou — Comedouro Elevado Regulável com Ventosa (155.0 → 99.9)
-- estilopata.com: produto removido — Brinquedo Interativo Dispenser de Petiscos para Gatos- RabbitFeeder (89.9 → )
-- estilopata.com: produto removido — Shampoo 5 em 1 Para Pets – Au.Migos 400ml (119.0 → )
-- estilopata.com: produto removido — Shampoo Pet Pelos Claros 400ml – Au.Migos (119.0 → )
-- estilopata.com: produto removido — Shampoo Pet Filhotes Au.Migos 400ml – Cães e Gatos (119.0 → )
+Mudanças nas lojas (últimas 48h): 417
+- doggos.com.br: produto novo — Tigela de Lamber com Bolinha para Cães ( → 147.0)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cachorro Breatheshield™ - Teal White Purple (31.99 → 29.99)
+- br-sparkpaws.com: voltou ao estoque — Christmas Knit Dog Sweater - Ribbon Bow (False → True)
+- br-sparkpaws.com: voltou ao estoque — Christmas Dog Hoodie - Ribbon Bow (False → True)
+- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Beige (False → True)
+- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Blue (False → True)
+- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Pink (False → True)
+- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Magenta (False → True)
+- br-sparkpaws.com: esgotou — Human Pajama Pants - Reindeers (True → False)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (31.99 → 29.99)
+- br-sparkpaws.com: esgotou — PuffShield Winter Jacket - Brown (True → False)
+- br-sparkpaws.com: esgotou — PuffShield Winter Jacket - Blue (True → False)
+- br-sparkpaws.com: voltou ao estoque — PuffShield Winter Jacket - Purple (False → True)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cachorro Breatheshield™ - Rosa marinho (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Breatheshield™ Dog Raincoat - Neon Orange (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Breatheshield™ Dog Raincoat - Purple (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Verde Marrom Castanho (31.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Branco limão marinho (31.99 → 29.99)
+- nandog.com.br: esgotou — Cama para Gatos & Cachorros Abacaxi (True → False)
+- pethonesty.com: esgotou — Bladder Health Cranberry 3-Pack (Bacon Flavor) (True → False)
+- pethonesty.com: esgotou — Gentle Grooming Essentials Bundle (True → False)
+- pethonesty.com: esgotou — Restore + Soothe Spray (4 Ounce) (True → False)
+- pethonesty.com: esgotou — Bladder Health Cranberry (Bacon Flavor) (True → False)
+- pelsbarn.com: preço mudou — Protecting Car Bed 3.0 (89.0 → 79.0)
+- casapetloja.com: produto novo — Brinquedo Pet Esquilinho em Movimento ( → 249.9)
+- casapetloja.com: preço mudou — Fraldinha Pet Reutilizável Pantis (139.9 → 129.9)
+- casapetloja.com: preço mudou — Papel Toalha Ultra Absorvente Xixipet - 50 unds (249.9 → 219.9)
+- casapetloja.com: esgotou — Vestido Merry Christmas (True → False)
+- shopcao.com.br: preço mudou — [PROMO] Palitinhos Doogs 8mm para Cães 1kg (36.9 → 54.9)
+- manuka4patas.com.br: preço mudou — Receita Petiscos Vol 1 (31.0 → 29.0)
+- manuka4patas.com.br: preço mudou — 18 Dicas práticas de limpeza para quem tem pets em casa (31.0 → 29.0)
 
-Produtos lançados nos últimos 30 dias: 36
+Produtos lançados nos últimos 30 dias: 37
 - pelsbarn.com | Luxurious Blanket | R$/US$ 34.0 | https://pelsbarn.com/products/luxurious-blanket
 - pelsbarn.com | Luxurious Pillow | R$/US$ 29.0 | https://pelsbarn.com/products/luxe-pillow
+- casapetloja.com | Gorro Pet Rena | R$/US$ 115.9 | https://casapetloja.com/products/gorro-pet-rena
 - casapetloja.com | Brinquedo Pet Esquilinho em Movimento | R$/US$ 249.9 | https://casapetloja.com/products/brinquedo-pet-esquilinho-em-movimento
 - casapetloja.com | Vestido pet Biscoitinho | R$/US$ 169.9 | https://casapetloja.com/products/vestido-pet-biscoitinho
 - casapetloja.com | Macacão Anti-sujeira Pet Loufy | R$/US$ 199.9 | https://casapetloja.com/products/macacao-anti-sujeira-pet-loufy
@@ -84,4 +85,4 @@ Produtos lançados nos últimos 30 dias: 36
 - estilopata.com | Cortador de Unhas Pet com LED e Lixa | R$/US$ 119.0 | https://estilopata.com/products/cortador-de-unhas-pet
 - nandog.com.br | My BFF Mystery Toy | R$/US$ 129.0 | https://nandog.com.br/products/my-bff-mystery-toy
 
-Tipos de produto mais comuns nas lojas: sem tipo (1967), ração seca (373), vitaminas e suplementos (275), moletom e casaco (186), 0 (146), acessórios para animais de estimação (146), ração úmida (141), brinquedo (133), single (123), animais e produtos para animais de estimação (118), roupa (113), petiscos para cães (112), cama (110), antipulgas e carrapatos (104), medicamentos (87)
+Tipos de produto mais comuns nas lojas: sem tipo (1967), ração seca (373), vitaminas e suplementos (275), moletom e casaco (186), 0 (146), acessórios para animais de estimação (146), ração úmida (141), brinquedo (133), single (123), animais e produtos para animais de estimação (119), roupa (113), petiscos para cães (112), cama (110), antipulgas e carrapatos (104), medicamentos (87)
