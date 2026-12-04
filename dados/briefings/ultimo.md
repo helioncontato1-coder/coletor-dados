@@ -1,110 +1,105 @@
-# Briefing de tendências — 2026-12-03
+# Briefing de tendências — 2026-12-04
 
-Gerado em 2026-12-03 18:06 (Brasília). Modelo: models/gemini-3.5-flash
+Gerado em 2026-12-04 07:46 (Brasília). Modelo: models/gemini-3.5-flash
 
 ## Análise do estrategista
 
-**BRIEFING DE TENDÊNCIAS E OPORTUNIDADES — HELION**
+**BRIEFING ESTRATÉGICO DE TENDÊNCIAS — HELION**
 
 **Para:** Diretor de Marketing  
 **De:** Estrategista de Tendências  
-**Assunto:** Análise de Concorrência e Oportunidades de Tráfego/Produtos
+**Assunto:** Análise de Concorrência e Oportunidades (Últimas 48h e Lançamentos)
 
 ---
 
-### 1) Tendências Detectadas nos Dados
+### 1. Tendências Identificadas nos Dados
 
-1. **Alta Forte e Esgotamento Rápido da Linha de Natal:**
-   A demanda por vestuário natalino está altíssima. A **br-sparkpaws.com** esgotou itens como *Christmas Knit Dog Sweater - Ribbon Bow*, *Snow Day Village* e *Knit Pom Pom Dog Beanie Hat - Santa*. A **casapetloja.com** esgotou o *Vestido Merry Christmas* e lançou mais de 8 itens natalinos (ex: *Gorro Pet Rena*, *Manta Pet Presentinho de Natal*, *Ursinho com Batimentos Cardíacos Reninha*).
-2. **Explosão de Brinquedos Interativos e com Movimento Automático:**
-   Houve foco expressivo em brinquedos de estímulo próprio. A **casapetloja.com** lançou o *Brinquedo Pet Esquilinho em Movimento* (R$ 249,9) e a *Tartaruga Saltitante* (R$ 249,9); a **petsafi.com** lançou o *Brinquedo Interativo para Gatos com Movimento Automático* (R$ 79,0); e a **doggos.com.br** lançou a *Bola Saltitante com LED* (R$ 97,0).
-3. **Nicho de Mobilidade e Cuidados com Pets Sênior/Especiais:**
-   A **velupet.com** fez lançamentos pesados focados em mobilidade ortopédica (ex: *Kit Mobilidade Total* a R$ 848,9, *Rampa Pet de Madeira Regulável* a R$ 997,0 e *Arnês de Apoio e Elevação* a R$ 357,9). Na **pethonesty.com**, itens de saúde preventiva como o *Bladder Health Cranberry 3-Pack* esgotaram.
-4. **Descontos em Massa e Rotatividade em Moda/Inverno (Fleece e Moletons):**
-   A **br-sparkpaws.com** teve esgotamento da linha *Quilted Classic Winter Coat* (nas cores Beige, Pink, Red, Magenta) e promoveu quedas de preço generalizadas em kits da linha *Essential Dog Hoodie* (pacotes de 2 e 3 peças).
+1. **Ofensiva Massiva de Moda Natalina e Temática:** A concorrente `casapetloja.com` focou fortemente no catálogo de fim de ano com lançamentos recentes como *Gorro Pet Rena* (R$ 115,90), *Vestido Pet Merry Christmas* (R$ 199,90), *Roupinha Natalina Pet Pupy* (R$ 199,90) e *Manta Pet Presentinho de Natal* (R$ 149,90).
+2. **Brinquedos Interativos Automatizados (Movimento & LED):** Alta presença de itens com estímulo ativo. Exemplos: *Brinquedo Pet Esquilinho em Movimento* e *Tartaruga Saltitante* (`casapetloja.com` - R$ 249,90 cada), *Brinquedo Interativo com Movimento Automático* (`petsafi.com` - R$ 78,9) e *Bola Saltitante com LED* (`doggos.com.br` - R$ 97,0).
+3. **Camas Calmantes e Proteção de Sofá:** Foco em conforto/ansiedade com apelo estético. A `pelsbarn.com` lançou a *Pelsbarn Teddy Sofa Bed* (US$ 109.0) e a `br-sparkpaws.com` lançou a *Calming Fluffy Couch Cover Dog Bed* (US$ 54.99). A alta demanda da categoria é confirmada pelo esgotamento da manta calmante da Pelsbarn.
+4. **Nicho de Alta Inflação e Reajustes de Margem:** A loja `shopcao.com.br` realizou aumentos generalizados de preço nas últimas 48h em petiscos (ex: *Petisco Churu* subiu de R$ 22,90 para R$ 29,90), tapetes higiênicos e rações. A `doggos.com.br` também aumentou o *Tapete Inflável de Água* (R$ 107,00 → R$ 117,00).
+5. **Soluções de Mobilidade para Pets Sênior (Alto Ticket):** A `velupet.com` lançou uma linha robusta focada em saúde e mobilidade, como a *Rampa Pet de Madeira Regulável* (R$ 997,00) e kits combinados (*Kit Mobilidade Total* por R$ 848,90 e *Kit Mobilidade Ativa* por R$ 504,90).
 
 ---
 
-### 2) Ângulos de Conteúdo para Instagram
+### 2. Ângulos de Conteúdo para o Instagram
 
-* **Ângulo 1 (Emoção/FOMO Natalino):** *"Seu pet pronto para a foto da ceia de Natal."* 
-  * *Abordagem:* Vídeos estilo reels mostrando a transformação do pet com roupinhas/mantas natalinas. Aproveita a escassez demonstrada pelos esgotamentos na Sparkpaws e Casa Pet Loja.
-* **Ângulo 2 (Problema x Solução - Animação/Gasto de Energia):** *"Deixe seu pet entretido sozinho enquanto você trabalha."*
-  * *Abordagem:* Demonstração visual do brinquedo em ação (estilo *Esquilinho em Movimento* ou *Bola Saltitante com LED*). Foco no benefício prático e no apelo visual do movimento para gerar compras por impulso.
-* **Ângulo 3 (Cuidado e Amor / Pet Idoso):** *"Como dar mais qualidade de vida e conforto para o seu amigo que já está envelhecendo."*
-  * *Abordagem:* Conteúdo emotivo mostrando cães idosos subindo rampas ou sendo ajudados por arnês de elevação, aproveitando o movimento de mercado puxado pela Velú Pet.
-
----
-
-### 3) Produtos para Pesquisar Fornecedor Nacional (Dropshipping/Estoque Rápido)
-
-* **Brinquedos Interativos com LED / Movimento Automático:** Itens como a *Bola Saltitante com LED* (vista na Doggos) e *Brinquedos de Movimento Automático* (vistos na Casa Pet Loja e Petsafi).
-* **Cortador de Unhas Pet com LED e Lixa:** Item funcional com apelo visual de transformação (lançado na **estilopata.com** por R$ 119,0).
-* **Equipamentos de Mobilidade e Arnês de Elevação:** *Arnês de Apoio e Elevação* e *Rampas Reguláveis* (validação de alto ticket vista na **velupet.com**).
-* **Tapetes/Protetores Absorventes e Higiene:** *Papel Toalha Ultra Absorvente Xixipet* (visto na **casapetloja.com**).
+* **Ângulo 1 (Emoção/Natal): "O Primeiro Natal do seu Filho de 4 Patas":**
+  * *Abordagem:* Vídeos focados em gerar urgência emocional usando vestuário e acessórios natalinos (inspirado nos lançamentos da `casapetloja.com`). Mostrar a preparação da casa e o pet vestido para a foto em família.
+* **Ângulo 2 (Dor/Conforto): "Proteja seu Sofá e Acalme a Ansiedade do seu Cão ao Mesmo Tempo":**
+  * *Abordagem:* Vídeos estilo UGC mostrando a transição do pet estressado/sujando o sofá para relaxando em uma capa/caminha protetora aveludada (baseado nos lançamentos da `pelsbarn.com` e `br-sparkpaws.com`).
+* **Ângulo 3 (Curiosidade/Entretenimento): "O Brinquedo que 'Fala' a Língua do seu Pet":**
+  * *Abordagem:* Demonstração visual chamativa de brinquedos interativos com movimento automático e luzes LED (`petsafi.com` e `doggos.com.br`), destacando como o produto mantém o pet ocupado enquanto o dono trabalha.
 
 ---
 
-### 4) Alertas Operacionais e de Concorrência
+### 3. Produtos para Pesquisar Fornecedor no Brasil (Mineração)
 
-* **Itens Esgotados na Concorrência:**
-  * **pethonesty.com:** *Bladder Health Cranberry 3-Pack*, *Gentle Grooming Essentials Bundle*, *Restore + Soothe Spray*.
-  * **casapetloja.com:** *Vestido Merry Christmas*.
-  * **br-sparkpaws.com:** *Christmas Knit Dog Sweater (Ribbon Bow / Snow Day Village)*, *Christmas Dog Hoodie*, *Quilted Classic Winter Coat (Beige, Pink, Red, Magenta)*, *Knit Pom Pom Dog Beanie Hat - Santa*.
-* **Quedas de Preço (Acompanhar margens):**
-  * **pelsbarn.com:** *Protecting Car Bed 3.0* reduziu de 89.0 para 79.0.
-  * **casapetloja.com:** *Fraldinha Pet Reutilizável Pantis* (139.9 → 129.9) e *Papel Toalha Ultra Absorvente Xixipet* (249.9 → 219.9).
-  * **br-sparkpaws.com:** Reduções em dezenas de combos *Essential Dog Hoodie* (ex: 34.18 → 32.38) e *Moletom de veludo* (18.99 → 17.99).
-  * **manuka4patas.com.br:** E-books *Receita Petiscos Vol 1* e *18 Dicas práticas de limpeza* reduziram de 31.0 para 29.0.
-* **Lançamentos de Alto Ticket:**
-  * **velupet.com:** *Rampa Pet de Madeira Regulável até 75 cm* (R$ 997,0) e *Kit Mobilidade Total* (R$ 848,9).
-  * **casapetloja.com:** *Ursinho com Batimentos Cardíacos Reninha & Animals* (R$ 269,9).
+* **Protetores de Sofá Calmantes / Caminhas Fluffy:** (Inspirado em `pelsbarn.com` e `br-sparkpaws.com`).
+* **Brinquedos Interativos com Movimento Automático e LED:** (Inspirado em `casapetloja.com`, `petsafi.com` e `doggos.com.br`).
+* **Rampas Reguláveis e Arneses de Apoio/Elevação:** Produtos para pets idosos ou com mobilidade reduzida (`velupet.com`).
+* **Cortador de Unhas Pet com LED e Lixa:** Item funcional de cuidados domésticos (`estilopata.com` - R$ 119,00).
+
+---
+
+### 4. Alertas (Acompanhamento da Concorrência)
+
+* **Preços Subindo:** 
+  * `doggos.com.br`: *Brinquedo Tapete Inflável de Água para Cães* subiu de R$ 107,00 para R$ 117,00.
+  * `shopcao.com.br`: Reajustes para cima em diversos itens (ex: *Churu* de R$ 22,90 para R$ 29,90; *Tapete Higiênico Ultra Secão* de R$ 53,90 para R$ 62,90).
+* **Item Esgotado:** 
+  * `pelsbarn.com`: *Luxurious Calming Blanket* esgotou o estoque (status mudou para False).
+* **Item de Volta ao Estoque:** 
+  * `pelsbarn.com`: *Headrest Restraint Seatbelt for Extra Safety* voltou a ficar disponível.
+* **Lançamentos Recentes Notáveis (Últimas 48h / Lançamentos):** 
+  * `pelsbarn.com`: Lançamento da *Pelsbarn Teddy Sofa Bed* (US$ 109.0).
+  * `casapetloja.com`: Lançamento do *Gorro Pet Rena* (R$ 115,90).
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 428
-- pethonesty.com: esgotou — Bladder Health Cranberry 3-Pack (Bacon Flavor) (True → False)
-- pethonesty.com: esgotou — Gentle Grooming Essentials Bundle (True → False)
-- pethonesty.com: esgotou — Restore + Soothe Spray (4 Ounce) (True → False)
-- pethonesty.com: esgotou — Bladder Health Cranberry (Bacon Flavor) (True → False)
-- pelsbarn.com: preço mudou — Protecting Car Bed 3.0 (89.0 → 79.0)
-- casapetloja.com: produto novo — Brinquedo Pet Esquilinho em Movimento ( → 249.9)
-- casapetloja.com: preço mudou — Fraldinha Pet Reutilizável Pantis (139.9 → 129.9)
-- casapetloja.com: preço mudou — Papel Toalha Ultra Absorvente Xixipet - 50 unds (249.9 → 219.9)
-- casapetloja.com: esgotou — Vestido Merry Christmas (True → False)
-- shopcao.com.br: preço mudou — [PROMO] Palitinhos Doogs 8mm para Cães 1kg (36.9 → 54.9)
-- manuka4patas.com.br: preço mudou — Receita Petiscos Vol 1 (31.0 → 29.0)
-- manuka4patas.com.br: preço mudou — 18 Dicas práticas de limpeza para quem tem pets em casa (31.0 → 29.0)
-- br-sparkpaws.com: esgotou — Christmas Knit Dog Sweater - Ribbon Bow (True → False)
-- br-sparkpaws.com: esgotou — Christmas Knit Dog Sweater - Snow Day Village (True → False)
-- br-sparkpaws.com: esgotou — Christmas Dog Hoodie - Ribbon Bow (True → False)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Midnight Blue, Crimson Red (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Black, Midnight Blue (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Crimson Red (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Midnight Blue (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Black (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue, Purple Taupe (33.28 → 31.48)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue, Dusty Pink (35.08 → 33.28)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue, Burgundy (35.08 → 33.28)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Teal, Burgundy (35.08 → 33.28)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Purple Taupe (32.38 → 30.58)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Dusty Pink (35.98 → 34.18)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Burgundy (35.98 → 34.18)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Teal, Slate Blue, Burgundy (51.01 → 48.37)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Teal, Slate Blue (34.18 → 32.38)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Teal (34.18 → 32.38)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: esgotou — SPARK Suéter para Cães de Fleece Macio com Zíper - (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Beige (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Pink (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Red (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Magenta (True → False)
-- br-sparkpaws.com: esgotou — Knit Pom Pom Dog Beanie Hat - Santa (True → False)
-- br-sparkpaws.com: preço mudou — Moletom com capuz de veludo - Xadrez Turquesa (18.99 → 17.99)
-- br-sparkpaws.com: preço mudou — Around the World Dog Hoodies (16.99 → 15.99)
+Mudanças nas lojas (últimas 48h): 286
+- pelsbarn.com: produto novo — Pelsbarn Teddy Sofa Bed ( → 109.0)
+- pelsbarn.com: esgotou — Luxurious Calming Blanket for a calm, safe, and relaxed feeling (True → False)
+- pelsbarn.com: voltou ao estoque — Headrest Restraint Seatbelt for Extra Safety (False → True)
+- casapetloja.com: produto novo — Gorro Pet Rena ( → 115.9)
+- doggos.com.br: preço mudou — Brinquedo Tapete Inflável de Água para Cães (107.0 → 117.0)
+- shopcao.com.br: preço mudou — Ração Úmida PremieR Pet Golden Gourmet Carne para Cães Adultos de Porte Pequeno 85g (3.33 → 3.9)
+- shopcao.com.br: preço mudou — Ração Úmida Sachê GoldeN Gourmet Para Cães Filhotes Sabor Frango 85g (3.33 → 3.9)
+- shopcao.com.br: preço mudou — Ração Pedigree Sachê Cordeiro Ao Molho Para Cães Adultos De Raças Pequenas (3.33 → 3.7)
+- shopcao.com.br: preço mudou — Areia Cristais de Sílica Jambo Pet Fresco Cat para Gatos 1,8kg (31.9 → 33.9)
+- shopcao.com.br: preço mudou — Orelha Bovina Jack&Pup 100% Natural 300g (54.9 → 69.9)
+- shopcao.com.br: preço mudou — Ração Úmida Farmina Vet Life Hepatic para Gatos Adultos de Todas as Raças 85 g (17.9 → 20.9)
+- shopcao.com.br: preço mudou — Tapete Higiênico Ultra Secão 60x60 30 unidades (53.9 → 62.9)
+- shopcao.com.br: preço mudou — Areia Higiênica para Gatos Viva Verde Limpeza Plena grãos finos (64.9 → 69.9)
+- shopcao.com.br: preço mudou — Petisco Churu Atum com Salmão 56g (22.9 → 29.9)
+- shopcao.com.br: preço mudou — Ração Premier Nutrição Clínica Obesidade Para Cães Adultos Raças Pequenas (98.9 → 105.9)
+- shopcao.com.br: preço mudou — Ração Ecopet Original para Cães Adultos Sabor Frango e Carne 20kg (274.9 → 311.9)
+- shopcao.com.br: preço mudou — Ração Úmida Farmina Vet Life Obesity para Gatos Adultos de Todas as Raças 85 g (16.9 → 18.9)
+- shopcao.com.br: preço mudou — Ração Úmida Premier Sachê Nutrição Clínica Urinário Para Gatos Adultos 70g (14.9 → 15.9)
+- shopcao.com.br: preço mudou — Tapete Higiênico Jambo Golden Premium - 30un (72.9 → 78.9)
+- shopcao.com.br: preço mudou — Tapete Higiênico Biodegrável Biosec Eco 80x60cm (22.9 → 25.9)
+- shopcao.com.br: preço mudou — Petisco Churu para Gatos Sabor Atum e Galinha 56g (22.9 → 29.9)
+- shopcao.com.br: preço mudou — Tapete Higiênico Great Pets Dry Bamboo Slim 60 x 80cm -30 Unidades (108.9 → 117.9)
+- shopcao.com.br: preço mudou — Origens Petisco Natural Fêmur 180g (15.9 → 19.9)
+- shopcao.com.br: preço mudou — Ração Premier Vitta Natural para Cães Adultos de Porte Pequeno Sabor Carne e Arroz - 15kg (129.9 → 142.9)
+- shopcao.com.br: preço mudou — Petisco Churu para Gatos Sabor Camarão e Galinha 56g (22.9 → 29.9)
+- shopcao.com.br: preço mudou — Petisco Churu Sabor Galinha com aroma de Caranguejo para Gatos 56g (22.9 → 26.9)
+- shopcao.com.br: preço mudou — Petisco Churu para Gatos Sabor Galinha e Queijo 56g (22.9 → 29.9)
+- shopcao.com.br: preço mudou — Areia Higiênica Great Pets Biodegradável Grossa para Gatos (30.9 → 35.9)
+- shopcao.com.br: preço mudou — Ração Úmida N&D Natural para Gatos Sabor Atum e Camarão 70 g (16.9 → 18.9)
+- shopcao.com.br: preço mudou — Ração Seca N&D Tropical Selection Frango, Cereais e Frutas Tropicais para Cães Adultos de Raças Minis (88.9 → 99.9)
+- shopcao.com.br: preço mudou — Gastrointestinal Low Fat Small Dog (127.9 → 136.9)
+- shopcao.com.br: preço mudou — Suplemento Organnact Promun Defense Boost Dog 3ml (48.9 → 59.9)
+- shopcao.com.br: preço mudou — Formula natural Life Adulto Port Medio e Grande 15Kg (237.9 → 269.9)
+- shopcao.com.br: preço mudou — Ração Úmida para Gatos Farmina Vet Life Struvite 85g (16.9 → 18.9)
+- shopcao.com.br: preço mudou — Areia Pipicat Ultra Dry para Gatos (55.9 → 64.9)
+- shopcao.com.br: preço mudou — Ração Úmida Fórmula Natural Vet Care Urinária para Gatos 100 g (13.9 → 15.9)
+- shopcao.com.br: preço mudou — Ração Origens Class Cães Adultos Carne e Frango 15kg (129.9 → 144.9)
+- shopcao.com.br: preço mudou — Ração Úmida GranPlus Sachê Gourmet Frango para Cães Filhotes 100g (3.4 → 3.8)
+- shopcao.com.br: preço mudou — Ração Úmida Champ Sachê Sabor Caseiro Carne para Cães Adultos 85g (2.5 → 2.99)
+- shopcao.com.br: preço mudou — Areia Sílica Great Pets Grossa para Gatos 1,6kg (32.9 → 37.9)
 
-Produtos lançados nos últimos 30 dias: 35
+Produtos lançados nos últimos 30 dias: 34
 - pelsbarn.com | Luxurious Blanket | R$/US$ 34.0 | https://pelsbarn.com/products/luxurious-blanket
 - pelsbarn.com | Luxurious Pillow | R$/US$ 29.0 | https://pelsbarn.com/products/luxe-pillow
 - casapetloja.com | Gorro Pet Rena | R$/US$ 115.9 | https://casapetloja.com/products/gorro-pet-rena
@@ -119,7 +114,7 @@ Produtos lançados nos últimos 30 dias: 35
 - casapetloja.com | Macacão Pet Holiday | R$/US$ 179.9 | https://casapetloja.com/products/macacao-pet-holiday
 - casapetloja.com | Roupinha Pet Magia de Natal | R$/US$ 189.9 | https://casapetloja.com/products/roupinha-pet-magia-de-natal
 - casapetloja.com | Manta Pet Presentinho de Natal | R$/US$ 149.9 | https://casapetloja.com/products/manta-pet-presentinho-de-natal
-- petsafi.com | Brinquedo Interativo para Gatos com Movimento Automático e 2 Iscas com Penas | R$/US$ 79.0 | https://petsafi.com/products/brinquedo-interativo-para-gatos-com-movimento-automatico-e-2-iscas-com-penas
+- petsafi.com | Brinquedo Interativo para Gatos com Movimento Automático e 2 Iscas com Penas | R$/US$ 78.9 | https://petsafi.com/products/brinquedo-interativo-para-gatos-com-movimento-automatico-e-2-iscas-com-penas
 - doggos.com.br | Tigela de Lamber com Bolinha para Cães | R$/US$ 147.0 | https://doggos.com.br/products/tigela-de-lamber-com-bolinha-para-caes
 - doggos.com.br | Brinquedo Bola Saltitante com LED para Cães | R$/US$ 97.0 | https://doggos.com.br/products/brinquedo-bola-saltitante-com-led-para-caes
 - doggos.com.br | Brinquedo João Bobo Colorido para Cães | R$/US$ 77.0 | https://doggos.com.br/products/brinquedo-joao-bobo-com-penas-para-caes
@@ -134,7 +129,6 @@ Produtos lançados nos últimos 30 dias: 35
 - velupet.com | Kit Mobilidade Total — Joelheira + Protetor de Patas + Arnês + Caminha Ortopédica | R$/US$ 848.9 | https://velupet.com/products/kit-mobilidade-total
 - velupet.com | Kit Mobilidade Ativa — Joelheira + Protetor de Patas + Arnês de Elevação | R$/US$ 504.9 | https://velupet.com/products/kit-mobilidade-ativa
 - velupet.com | Kit Mobilidade Essencial — Joelheira Ajustável + Protetor de Patas Antiderrapante | R$/US$ 290.9 | https://velupet.com/products/kit-mobilidade-essencial
-- velupet.com | Suporte de Jarrete com Mola: Apoio para Cães — Velú Pet | R$/US$ 340.9 | https://velupet.com/products/suporte-jarrete-cachorro
 - manuka4patas.com.br | Placa com nome do Pet | R$/US$ 65.0 | https://manuka4patas.com.br/products/placa-com-nome-do-pet
 - manuka4patas.com.br | MIMO Cortador de Biscoito | R$/US$ 0.0 | https://manuka4patas.com.br/products/mimo-cortador-de-biscoito
 - br-sparkpaws.com | Calming Fluffy Couch Cover Dog Bed - Brown | R$/US$ 54.99 | https://br-sparkpaws.com/products/calming-fluffy-couch-cover-dog-bed-brown
