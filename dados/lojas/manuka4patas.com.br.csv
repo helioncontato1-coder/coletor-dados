@@ -1,4 +1,5 @@
 id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,tags,link
+15623263584482,Comedouro Duna | Personalize o nome do seu Pet,,160.0,430.0,,30,True,2026-12-04,"best seller, comedouro, comer",https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet
 9253266227426,CONDICIONADOR AVEIA ORGÂNICA | Pele Sensível e Avermelhada,Animais e produtos para animais de estimação,117.0,117.0,,1,True,2026-07-07,"Aveia, hidratacao",https://manuka4patas.com.br/products/condicionador-aveia-organica-pele-sensivel-e-avermelhada
 15602317426914,Placa com nome do Pet,,65.0,155.0,195.0,3,True,2026-11-26,,https://manuka4patas.com.br/products/placa-com-nome-do-pet
 15539254165730,MIMO Cortador de Biscoito,,0.0,0.0,,1,True,2026-11-25,,https://manuka4patas.com.br/products/mimo-cortador-de-biscoito
@@ -33,8 +34,8 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 9303948591330,Tampa Chuveiro,,24.9,24.9,,2,True,2026-08-16,tudo,https://manuka4patas.com.br/products/tampa-chuveiro
 9303948493026,Marcador de página de livro | Cachorro,,24.9,24.9,,1,True,2026-08-16,tudo,https://manuka4patas.com.br/products/marcador-de-paginas-de-livros-cachorro
 9272469324002,CONDICIONADOR ÓLEO DE ARGAN | Pele Longos ou Opacos,Animais e produtos para animais de estimação,117.0,117.0,,1,True,2026-07-17,"baunilha, hidratacao",https://manuka4patas.com.br/products/condicionador-oleo-de-argan-pele-longos-ou-opacos
-9297614045410,Brinquedo Interativo Pião,,139.0,139.0,,4,True,2026-08-09,"comedouro, comer",https://manuka4patas.com.br/products/brinquedo-interativo-ovo
-9289736913122,Comedouro Nórdico | Personalize o nome do seu Pet,,160.0,430.0,,30,True,2026-08-04,"comedouro, comer",https://manuka4patas.com.br/products/comedouro-nordico-personalize-o-nome-do-seu-pet
+9297614045410,Brinquedo Interativo Pião,,139.0,139.0,,4,True,2026-08-09,"best seller, comedouro, comer",https://manuka4patas.com.br/products/brinquedo-interativo-ovo
+9289736913122,Comedouro Nórdico | Personalize o nome do seu Pet,,160.0,430.0,,30,True,2026-08-04,"best seller, comedouro, comer",https://manuka4patas.com.br/products/comedouro-nordico-personalize-o-nome-do-seu-pet
 9241655836898,CONDICIONADOR MANTEIGA DE KARITÉ | Pele Normal a Seca,Animais e produtos para animais de estimação,117.0,117.0,,1,True,2026-07-01,"hidratacao, Lavanda e Manteiga de Karité",https://manuka4patas.com.br/products/condicionador-lavanda-pele-normal
 9287883784418,KIT LAVANDA Casa e Peludo,,394.0,394.0,511.0,1,True,2026-08-03,"kit, Lavanda, Lavanda e Manteiga de Karité",https://manuka4patas.com.br/products/kit-lavanda-casa-e-peludo
 9253531517154,Coleira Personalizada,,180.0,180.0,,12,True,2026-07-07,"coleira, coleira personalizada",https://manuka4patas.com.br/products/coleira-personalizada
@@ -42,7 +43,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 9190286852322,KIT CASA E PET LIMPOS,,491.0,491.0,,1,False,2026-05-05,"kit, neutralizador, neutralizador casa",https://manuka4patas.com.br/products/kit-casa-e-pet-limpos
 8010481828066,RASTELO TIRA PELOS,,79.0,79.0,,1,False,2023-01-29,"casalimpa, neutralizador, neutralizador casa, pelo, rastelo",https://manuka4patas.com.br/products/rastelo-tira-pelos-sofa
 9154678882530,Receita Petiscos Vol 1,,29.0,29.0,39.0,1,True,2026-03-29,"biscoito, ebook, petisco",https://manuka4patas.com.br/products/receita-petiscos-vol-1
-8689791631586,Kit Compre 2 Neutralizadores de 500ml ganhe 1 de 240ml,Animais e produtos para animais de estimação,382.0,382.0,,1,True,2024-08-28,"kit, neutralizador, neutralizador casa",https://manuka4patas.com.br/products/kit-compre-3-neutralizadores-de-500ml-ganhe-1-de-240ml
+8689791631586,Kit Compre 2 Neutralizadores de 500ml ganhe 1 de 240ml,Animais e produtos para animais de estimação,382.0,382.0,,1,False,2024-08-28,"kit, neutralizador, neutralizador casa",https://manuka4patas.com.br/products/kit-compre-3-neutralizadores-de-500ml-ganhe-1-de-240ml
 7843463430370,Colchonete Urban Jeans Escuro,Animais e produtos para animais de estimação,349.0,349.0,,1,False,2022-08-21,"colchonete, mimo, porai, tapete, viagem",https://manuka4patas.com.br/products/colchonete-urban-jeans-escuro
 7851026972898,Colchonete Avalon,Animais e produtos para animais de estimação,349.0,349.0,,1,True,2022-08-25,"colchonete, novidade, porai",https://manuka4patas.com.br/products/colchonete-urban-areia
 9068976177378,E-Book Cuidados Básicos com seu Pet no Verão,,0.0,0.0,,1,True,2026-01-02,,https://manuka4patas.com.br/products/e-book-cuidados-basicos-com-seu-pet-no-verao
@@ -179,20 +180,20 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7839451349218,HIDRATAÇÃO BAUNILHA E ÓLEO DE ARGAN | Pelos Longos,Animais e produtos para animais de estimação,107.0,107.0,,1,True,2022-08-18,"argan, hidratacao",https://manuka4patas.com.br/products/hidratacao-baunilha-e-oleo-de-argan-pelos-longos
 7839390630114,SHAMPOO AMÊNDOA FRESCA | Pele Seca,Animais e produtos para animais de estimação,117.6,117.6,147.0,1,True,2022-08-18,"amêndoa, Amêndoa Fresca, Shampoo",https://manuka4patas.com.br/products/shampoo-amendoa
 7839377457378,SHAMPOO BAUNILHA | Pelos Longos,Animais e produtos para animais de estimação,79.9,147.0,94.0,2,True,2022-08-18,"argan, Shampoo",https://manuka4patas.com.br/products/shampoo-baunilha-pelos-longos
-7839310643426,SHAMPOO FIGO | Neutralizador de Odores,Animais e produtos para animais de estimação,147.0,147.0,,1,True,2022-08-18,"Figo, Shampoo",https://manuka4patas.com.br/products/shampoo-figo-neutralizador-de-odores
+7839310643426,SHAMPOO FIGO | Neutralizador de Odores,Animais e produtos para animais de estimação,147.0,147.0,,1,True,2022-08-18,"best seller, Figo, Shampoo",https://manuka4patas.com.br/products/shampoo-figo-neutralizador-de-odores
 7831827087586,COLÔNIA FIGO,Animais e produtos para animais de estimação,127.0,127.0,,1,True,2022-08-11,"cilente, colonia, Figo",https://manuka4patas.com.br/products/colonia-figo
 7829892890850,COLÔNIA BAUNILHA,Animais e produtos para animais de estimação,127.0,127.0,127.0,1,False,2022-08-09,"argan, colonia",https://manuka4patas.com.br/products/colonia-baunilha
 7829858386146,COLÔNIA LAVANDA,Animais e produtos para animais de estimação,127.0,127.0,,1,False,2022-08-09,"colonia, lavanda, Lavanda e Manteiga de Karité",https://manuka4patas.com.br/products/colonia-lavanda
 7826390253794,HIDRATAÇÃO LAVANDA E MANTEIGA DE KARITÉ |Pele Normal a Seca,Animais e produtos para animais de estimação,90.95,90.95,107.0,1,True,2022-08-06,"hidratacao, Lavanda, Lavanda e Manteiga de Karité",https://manuka4patas.com.br/products/hidratacao-lavanda-e-manteiga-de-karite-pele-normal-a-seca
 7825434902754,BANHO A SECO FIGO | Neutralizador de Odores,Animais e produtos para animais de estimação,109.0,109.0,,1,True,2022-08-05,"Banho a Seco, Figo, porai",https://manuka4patas.com.br/products/banho-a-seco-figo-neutralizador-de-odores
-7825421107426,BANHO A SECO BAUNILHA | Pelos Longos,Animais e produtos para animais de estimação,109.0,109.0,,1,True,2022-08-04,"argan, Banho a Seco",https://manuka4patas.com.br/products/banho-a-seco-baunilha
+7825421107426,BANHO A SECO BAUNILHA | Pelos Longos,Animais e produtos para animais de estimação,109.0,109.0,,1,True,2022-08-04,"argan, Banho a Seco, best seller",https://manuka4patas.com.br/products/banho-a-seco-baunilha
 7825403347170,BANHO A SECO AMÊNDOA FRESCA | Pele Seca,Animais e produtos para animais de estimação,109.0,109.0,,1,False,2022-08-04,"amêndoa, Amêndoa Fresca, Banho a Seco",https://manuka4patas.com.br/products/banho-a-seco-amendoa
 7825394729186,BANHO A SECO AVEIA ORGÂNICA | Pele Sensível,Animais e produtos para animais de estimação,124.0,124.0,,1,True,2022-08-04,"Aveia, Aveia Organica, Banho a Seco, best seller",https://manuka4patas.com.br/products/banho-a-seco-aveia-organica
 7825076846818,FLORAL DE BACH CARÊNCIA E ABANDONO | para Cães de Gatos,Floral de Bach,49.0,49.0,,1,False,2022-08-04,"abandono, carencia, Floral de bach",https://manuka4patas.com.br/products/floral-de-bach-carencia-e-abandono-para-caes-de-gatos
-7825077141730,FLORAL DE BACH ANSIEDADE | para Cães e Gatos,Floral de Bach,49.0,49.0,,1,False,2022-08-04,"ansiedade, best seller, Floral de bach",https://manuka4patas.com.br/products/floral-de-bach-ansiedade-para-caes-e-gatos
+7825077141730,FLORAL DE BACH ANSIEDADE | para Cães e Gatos,Floral de Bach,49.0,49.0,,1,False,2022-08-04,"ansiedade, Floral de bach",https://manuka4patas.com.br/products/floral-de-bach-ansiedade-para-caes-e-gatos
 7825069015266,FLORAL DE BACH LAMBEDURA |  para Cães e Gatos,Floral de Bach,49.0,49.0,,1,False,2022-08-04,"Floral de bach, lambedura",https://manuka4patas.com.br/products/floral-de-bach-lambedura-para-caes-e-gatos
 7825047060706,FLORAL DE BACH MEDO | para Cães e Gatos,Floral de Bach,49.0,49.0,,1,False,2022-08-04,"Floral de bach, medo",https://manuka4patas.com.br/products/floral-de-bach-medo-para-caes-e-gatos
 7812698013922,SHAMPOO LAVANDA | Pele Normal a Seca,Shampoo,94.0,237.0,,3,True,2022-07-25,"Lavanda, Lavanda e Manteiga de Karité, Shampoo",https://manuka4patas.com.br/products/shampoo-lavanda-pele-normal-a-seca
-7811660710114,FLORAL DE BACH SOS | para Cães e Gatos,Floral de Bach,49.0,49.0,,1,False,2022-07-24,"best seller, Floral de bach, sos",https://manuka4patas.com.br/products/floral-de-bach-sos-para-caes-e-gatos
+7811660710114,FLORAL DE BACH SOS | para Cães e Gatos,Floral de Bach,49.0,49.0,,1,False,2022-07-24,"Floral de bach, sos",https://manuka4patas.com.br/products/floral-de-bach-sos-para-caes-e-gatos
 7808081133794,BANHO A SECO LAVANDA | Pele Normal e Seca,Animais e produtos para animais de estimação,109.0,109.0,,1,True,2022-07-21,"Banho a Seco, Lavanda, Lavanda e Manteiga de Karité, porai",https://manuka4patas.com.br/products/banho-a-seco-lavanda
-7808055148770,SHAMPOO AVEIA ORGÂNICA | Pele Sensível,,97.0,247.0,,3,True,2022-07-21,"Aveia, Aveia Organica, Shampoo",https://manuka4patas.com.br/products/shampoo-aveia-organica-pele-sensivel
+7808055148770,SHAMPOO AVEIA ORGÂNICA | Pele Sensível,,97.0,247.0,,3,True,2022-07-21,"Aveia, Aveia Organica, best seller, Shampoo",https://manuka4patas.com.br/products/shampoo-aveia-organica-pele-sensivel
