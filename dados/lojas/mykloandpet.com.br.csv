@@ -50,7 +50,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7762108252297,MOLETOM PARA PET BOMBOM,Moletom,100.0,100.0,,5,True,2024-06-24,"Novidades, Para Cachorros",https://mykloandpet.com.br/products/moletom-para-pet-bombom
 7762102059145,MOLETOM PARA PET BLUE JACK,Moletom,100.0,100.0,,5,True,2024-06-24,"Novidades, Para Cachorros",https://mykloandpet.com.br/products/moletom-para-pet-blue-jack
 7762114052233,COLETE PARA PET TEDDY JOY,Colete,140.0,140.0,,3,True,2024-06-24,"Coletes, Para Cachorros",https://mykloandpet.com.br/products/colete-para-pet-teddy-joy
-7229574611081,CACHORREL PARA PET RED 2.0,Cachorrel,87.0,87.0,,4,True,2023-07-29,"Cachorrel, Novidades, Para Cachorros",https://mykloandpet.com.br/products/cachorrel-para-pet-red-2-0
+7229574611081,CACHORREL PARA PET RED 2.0,Cachorrel,87.0,87.0,,4,False,2023-07-29,"Cachorrel, Novidades, Para Cachorros",https://mykloandpet.com.br/products/cachorrel-para-pet-red-2-0
 7717684871305,MANTA FLEECE BOWIE BRILHA NO ESCURO PARA PET,Manta,55.0,55.0,,1,True,2024-06-02,"Acessórios, Manta, Novidades, Para Cachorros, Para Gatos",https://mykloandpet.com.br/products/manta-fleece-bowie-brilha-no-escuro-para-pet
 7717684019337,MANTA FLEECE VERDE BIA STARS PARA PET,Manta,55.0,55.0,,1,True,2024-06-02,"Acessórios, Manta, Novidades, Para Cachorros, Para Gatos",https://mykloandpet.com.br/products/manta-fleece-verde-bia-stars-para-pet
 7717663441033,CACHORREL PARA PET CANELADA GALGO MILO,Cachorrel,135.0,135.0,,4,True,2024-06-02,"Cachorrel, Galgo, Novidades, Para Cachorros",https://mykloandpet.com.br/products/cachorrel-para-pet-canelada-galgo-milo
@@ -114,7 +114,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7217664557193,CAMISETA PARA PET FANTA PANT,Camiseta,79.9,79.9,,4,False,2023-06-26,"Camisetas, Novidades, Para Cachorros, sale",https://mykloandpet.com.br/products/camiseta-para-pet-fanta-pant
 6949748965513,MOLETOM PARA PET BOTONÊ MENTA,Moletom,89.5,89.5,,3,True,2022-07-13,"Novidades, Para Cachorros, sale",https://mykloandpet.com.br/products/moletom-botone-menta
 7197284958345,CACHORREL PARA PET CANELA STYLE,Cachorrel,85.0,85.0,,3,True,2023-05-08,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-canela-style
-7195294498953,CACHORREL PARA PET COLORS,Cachorrel,85.0,85.0,,4,True,2023-05-03,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-colors
+7195294498953,CACHORREL PARA PET COLORS,Cachorrel,85.0,85.0,,4,False,2023-05-03,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-colors
 7195059323017,CACHORREL PARA PET MARSHMALLOW,Cachorrel,85.0,85.0,,3,True,2023-05-03,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-marshmallow
 7193180766345,MOLETOM PARA PET BOTONÊ PINK,Moletom,89.5,89.5,,3,True,2023-04-28,"Novidades, Para Cachorros, sale",https://mykloandpet.com.br/products/moletom-botone-pink
 7109646188681,REGATA PARA PET FRIDA,Regata,69.9,69.9,,3,True,2022-12-22,"Para Cachorros, Regatas",https://mykloandpet.com.br/products/roupa-para-cachorro-regata-frida
@@ -125,11 +125,11 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7018999742601,CAMISETA PARA PET GREEN TEA STRIPE,Camiseta,74.0,74.0,,4,False,2022-09-13,"Camisetas, Coleção Canelauau, Para Cachorros, sale",https://mykloandpet.com.br/products/camiseta-para-pet-green-tea-stripe
 6949733040265,CAMISETA PARA PET DOTS.COM,Camiseta,74.0,74.0,,4,False,2022-07-13,"Camisetas, Coleção Canelauau, Novidades, Para Cachorros",https://mykloandpet.com.br/products/camiseta-para-pet-dots-com
 6949717639305,MOLETINHO PARA PET COFFEE LUREX,Moletinho,88.9,88.9,,4,True,2022-07-13,"Novidades, Para Cachorros",https://mykloandpet.com.br/products/moletinho-para-pet-coffee-lurex
-6949703876745,CACHORREL PARA PET LOLLIPOP POLENTINHA,Cachorrel,80.0,80.0,,4,True,2022-07-13,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-lollipop-polentinha
+6949703876745,CACHORREL PARA PET LOLLIPOP POLENTINHA,Cachorrel,80.0,80.0,,4,False,2022-07-13,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-lollipop-polentinha
 6949683232905,MOLETINHO PARA PET HOT DOG,Moletinho,60.83,60.83,,3,False,2022-07-13,"Novidades, Para Cachorros",https://mykloandpet.com.br/products/moletinho-para-pet-hot-dog
 6935697424521,CACHORREL PARA PET FLEECE MORANGUINHO,Cachorrel,79.9,79.9,,4,True,2022-06-28,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-fleece-moranguinho
 6935688315017,CACHORREL PARA PET MAYA,Cachorrel,84.5,84.5,,4,True,2022-06-28,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-maya
-6918926499977,CACHORREL PARA PET HAWKINS,Cachorrel,87.5,87.5,,4,True,2022-06-11,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-hawkins
+6918926499977,CACHORREL PARA PET HAWKINS,Cachorrel,87.5,87.5,,4,False,2022-06-11,"Cachorrel, Para Cachorros, sale",https://mykloandpet.com.br/products/cachorrel-para-pet-hawkins
 6918924042377,MOLETOM PARA PET COELHO VERDE,Moletom,98.0,98.0,,3,True,2022-06-11,"Novidades, Para Cachorros, sale",https://mykloandpet.com.br/products/moletom-para-pet-coelho-verde
 6895019098249,MOLETOM PARA PET PUNKY BREWSTER,Moletom,89.5,89.5,,3,True,2022-05-19,"Novidades, Para Cachorros, sale",https://mykloandpet.com.br/products/moletom-para-pet-punky-brewster
 6894345748617,MOLETOM PARA PET POLENTA CENORITA,Moletom,89.5,89.5,,3,True,2022-05-18,"Novidades, Para Cachorros, sale",https://mykloandpet.com.br/products/moletom-para-pet-polenta-cenorita
