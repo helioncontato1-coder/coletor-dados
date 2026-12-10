@@ -40,12 +40,12 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 8895593480459,Foldable water and food bowl in 1 (brown),Single,7.0,7.0,12.0,1,True,2024-11-11,,https://pelsbarn.com/products/foldable-water-and-food-bowl-in-1-brown
 8745033072907,Travel Beach Bag,Single,34.0,34.0,48.0,1,True,2024-07-25,,https://pelsbarn.com/products/a-doggy-bag-for-humans-pelsbarn
 8235420320011,Protecting Car Bed 3.0,Single,79.0,149.0,249.0,6,True,2023-05-03,"badge-black-friday-deal, collection-car-beds, holiday, OCB, shop-collection",https://pelsbarn.com/products/protecting-car-bed
-8220173304075,Headrest Restraint Seatbelt for Extra Safety,Single,15.0,15.0,34.0,1,True,2023-04-16,,https://pelsbarn.com/products/headrest-restraint-seatbelt
+8220173304075,Headrest Restraint Seatbelt for Extra Safety,Single,15.0,15.0,34.0,1,False,2023-04-16,,https://pelsbarn.com/products/headrest-restraint-seatbelt
 8488146305291,Comfy Protecting Car Bed 2.0,Single,99.0,139.0,,6,True,2024-03-01,"autobed, OCB, original",https://pelsbarn.com/products/comfy-protecting-car-bed
 8310314664203,Comfy Cuddle Car Bed Aussie,Single,79.0,139.0,198.0,9,True,2023-08-23,"autobed, original",https://pelsbarn.com/products/comfy-cuddle-car-bed-aussie-1
 8367956230411,Calming Relief Blanket for more comfort,Single,25.0,25.0,35.0,4,True,2023-11-14,shop-collection,https://pelsbarn.com/products/calming-relief-blanket
 8326595870987,Anti Tick & Flea Collar,Single,19.0,19.0,29.0,1,True,2023-09-18,,https://pelsbarn.com/products/anti-tick-flea-collar
-8259300851979,Soothing Lick Mat (vet recommended),Single,19.0,19.0,24.0,2,True,2023-05-31,,https://pelsbarn.com/products/soothing-lick-mat
+8259300851979,Soothing Lick Mat (vet recommended),Single,19.0,19.0,24.0,2,False,2023-05-31,,https://pelsbarn.com/products/soothing-lick-mat
 8272544497931,Dog Hair Remover,Single,24.0,24.0,34.0,1,True,2023-06-20,,https://pelsbarn.com/products/pelsbarn-dog-hair-remover
 8270828601611,Dog Mom Cap (One Size Fits All),Single,19.0,19.0,38.0,1,False,2023-06-17,,https://pelsbarn.com/products/dog-mom-dog-dad-hat
 8220183363851,Extra Safety Net Barrier (drive distraction-free),Single,22.0,22.0,44.0,1,True,2023-04-16,,https://pelsbarn.com/products/dog-car-net-barrier
