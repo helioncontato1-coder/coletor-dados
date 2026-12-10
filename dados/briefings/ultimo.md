@@ -1,104 +1,112 @@
-# Briefing de tendências — 2026-12-09
+# Briefing de tendências — 2026-12-10
 
-Gerado em 2026-12-09 03:00 (Brasília). Modelo: models/gemini-3.5-flash
+Gerado em 2026-12-10 06:53 (Brasília). Modelo: models/gemini-3.5-flash
 
 ## Análise do estrategista
 
 **BRIEFING DE TENDÊNCIAS E OPORTUNIDADES — HELION**
 **Para:** Diretor de Marketing  
 **De:** Estrategista de Tendências  
+**Data:** Atualização diária com dados de concorrência
 
 ---
 
-### 1. Tendências Identificadas (com base nos dados)
+### 1. Tendências Identificadas no Mercado (3 a 5)
 
-1. **Investimento Forte em Mobilidade Pet e Produtos de Alto Ticket (Saúde/Sênior):**  
-   A loja *velupet.com* lançou uma linha expressiva voltada à saúde articular e mobilidade, incluindo a *Rampa Pet de Madeira Regulável* (R$ 997,00), *Arnês de Apoio e Elevação* (R$ 357,90) e kits combinados (*Kit Mobilidade Total* por R$ 848,90 e *Kit Mobilidade Essencial* por R$ 290,90). É uma forte aposta no apelo emocional de cuidar de pets idosos ou com dores.
-2. **Brinquedos Interativos e Automáticos para Gasto de Energia:**  
-   Vários concorrentes lançaram itens de auto-entretenimento. A *petsafi.com* lançou o *Brinquedo Interativo para Gatos com Movimento Automático* (R$ 78,90); a *doggos.com.br* trouxe a *Bola Saltitante com LED* (R$ 97,00) e *Tigela de Lamber com Bolinha* (R$ 147,00); e a *casapetloja.com* apostou alto com o *Brinquedo Pet Esquilinho em Movimento* (R$ 249,90).
-3. **Virada de Estoque Sazonal (Fim dos Itens de Natal na Gringa vs. Lançamento Local):**  
-   A *br-sparkpaws.com* realizou uma remoção massiva de produtos natalinos nas últimas 48h (ex: *Christmas Knit Dog Sweater*, *Dog Christmas Pajamas* e pijamas humanos de Natal). Por outro lado, lojas brasileiras como a *casapetloja.com* ainda lançaram recentemente itens festivos como o *Gorro Pet Rena* (R$ 115,90) e o *Vestido pet Biscoitinho* (R$ 169,90).
-4. **Moda Conforto e "Tal Pai/Mãe, Tal Pet":**  
-   A *br-sparkpaws.com* teve reposições frequentes de peças focadas em conforto térmico e combinação tutor-pet, como o *SPARK Suéter para Cães de Fleece Macio com Zíper*, *Human Pajama Pants - Frosty Night* e o *Chapéu Pompom Humano - Caleidoscópio*.
+1. **Moda Festiva de Natal & Look Combinado (Pet + Tutor):**  
+   Forte tração em vestuário natalino e pijamas em par. A *br-sparkpaws.com* aumentou os preços de diversos pijamas de Natal (como o *Dog Christmas Pajama - Frosty Night* e *Human Pajama Top - Frosty Night*) e esgotou itens de época (como o *Knit Pom Pom Dog Beanie Hat - Santa*). Em paralelo, a *casapetloja.com* lançou diversos itens da temática (*Gorro Pet Rena*, *Vestido pet Biscoitinho*, *Roupinha Natalina Pet Pupy*).
 
----
+2. **Brinquedos Interativos Automatizados e de Movimento:**  
+   Foco em brinquedos que se movimentam sozinhos para entretenimento sem auxílio do tutor. Destaques para os lançamentos da *casapetloja.com* (*Brinquedo Pet Esquilinho em Movimento* por R$ 249,9 e *Brinquedo Pet Interativo Saltitante Tartaruga* por R$ 239,9), da *petsafi.com* (*Brinquedo Interativo para Gatos com Movimento Automático*) e da *doggos.com.br* (*Brinquedo Bola Saltitante com LED*).
 
-### 2. Ângulos de Conteúdo para Instagram (Tráfego & Emoção)
+3. **Segurança Veicular e Acessórios de Viagem:**  
+   Acessórios de transporte veicular apresentam alta procura. A *pelsbarn.com* esgotou o cinto de segurança de encosto (*Headrest Restraint Seatbelt for Extra Safety*), enquanto a *velupet.com* lançou recentemente o *Cinto de Segurança Pet para Carro* (R$ 107,0).
 
-* **Ângulo 1 (Dor/Saúde Ortopédica - Apelo Emocional):**  
-  *Conceito:* "Você sabia que pular do sofá destrói as articulações do seu pet idoso?"  
-  *Foco:* Vídeo mostrando a dificuldade de cães para subir no sofá/cama, apresentando rampas reguláveis e suportes de mobilidade (aproveitando o gancho dos lançamentos da *velupet.com*).
-* **Ângulo 2 (Auto-entretenimento para Pets Ansiosos):**  
-  *Conceito:* "Como manter seu pet entretido enquanto você trabalha fora."  
-  *Foco:* Demonstrativo dinâmico de brinquedos interativos automáticos com LED e movimento (*doggos.com.br* / *petsafi.com* / *casapetloja.com*), mostrando a reação do pet ao ver o brinquedo se mexer sozinho.
-* **Ângulo 3 (Higiene Sem Estresse / Praticidade em Casa):**  
-  *Conceito:* "Chega de machucar a patinha do seu pet no escuro."  
-  *Foco:* Vídeo mostrando a facilidade e segurança de cortar unhas em casa usando o *Cortador de Unhas Pet com LED e Lixa* (modelo lançado pela *estilopata.com* a R$ 119,00).
+4. **Acessórios de Estilo Rápido (Bandanas/Cachorrel):**  
+   Alta rotatividade de acessórios têxteis leves. A loja *mykloandpet.com.br* esgotou sequencialmente 4 variações da sua linha de bandanas/cachorrel (*RED 2.0*, *COLORS*, *LOLLIPOP POLENTINHA* e *HAWKINS*).
 
 ---
 
-### 3. Produtos para Pesquisar Fornecedores (Nacionais/Dropshipping)
+### 2. Ângulos de Conteúdo para Instagram (Tráfego & Impulso)
 
-1. **Cortador de Unhas Pet com LED e Lixa:** Lançado na *estilopata.com* por R$ 119,00 (excelente apelo visual para anúncios de conversão).
-2. **Brinquedos Automáticos / Bolas Saltitantes com LED:** Presentes na *doggos.com.br* (R$ 97,00) e *petsafi.com* (R$ 78,90).
-3. **Rampas Pet Reguláveis e Arneses de Elevação:** Linha com margem alta testada pela *velupet.com* (preços de R$ 290,90 a R$ 997,00).
-4. **Tigelas de Lamber com Ventosa / Interativas:** Item em alta para desacelerar a alimentação (*doggos.com.br* a R$ 147,00).
+* **Ângulo 1 (Viral / Matching Look): "Pijama Combinando com o Pet"**  
+  *Conceito:* Reels mostrando o tutor e o pet vestidos com a mesma estampa ou tema natalino.  
+  *Gatilho:* Desejo de pertencimento, fofura e compra por impulso de fim de ano (aproveitando o gancho dos aumentos de preços e estoque na *br-sparkpaws.com* e lançamentos na *casapetloja.com*).
+
+* **Ângulo 2 (Problema x Solução): "Pet Ocupado Enquanto Você Trabalha"**  
+  *Conceito:* Criativo focado na autonomia do brinquedo com movimento automático. Mostrar o pet interagindo sozinho com o produto (*Brinquedo Esquilinho em Movimento* ou *Bola Saltitante com LED*).  
+  *Gatilho:* Alívio da culpa do tutor por não ter tempo de brincar o tempo todo.
+
+* **Ângulo 3 (Alerta de Segurança): "Seu Pet Vai Solto no Banco do Carro?"**  
+  *Conceito:* Vídeo mostrando o risco de viajar com o pet solto x a facilidade do cinto/restrição veicular adaptável.  
+  *Gatilho:* Cuidado e proteção (aproveitando o esgotamento do cinto veicular na *pelsbarn.com*).
 
 ---
 
-### 4. Alertas de Mercado (Últimas 48h)
+### 3. Produtos para Pesquisar Fornecedor Nacional (Dropshipping/Nacional)
 
-* **Esgotados (Gargalo de demanda/estoque):**  
-  Na *br-sparkpaws.com*, esgotaram o suéter *Knit Dog Sweater - Classic Polka Dot*, o casaco *Quilted Classic Winter Coat - Black*, além de peças de pijama como *Human Pajama Pants - Candy Cane* e *Dog Christmas Pajama - Candy Cane*.
-* **Remoções de Catálogo:**  
-  * *shopcao.com.br:* Removeu o combo *5 Bifinhos Quatree Snacks para Cães 60g*.  
-  * *br-sparkpaws.com:* Limpeza em massa de mais de 15 variações de roupas e pijamas de Natal (*Christmas Knit Dog Sweater*, *Human Pajama Top - Teddy Christmas*, etc.).
-* **Lançamentos de Alto Valor (High Ticket):**  
-  A *velupet.com* lançou o *Kit Mobilidade Total* (R$ 848,90) e a *Rampa Pet de Madeira* (R$ 997,00), sinalizando espaço para ofertas de maior ticket no nicho pet brasileiro.
+* **Cintos e Restrições de Segurança Veicular:** Demandados na *pelsbarn.com* (esgotado) e *velupet.com*.
+* **Brinquedos Interativos Automatizados (Com sensor, LED ou movimento automático):** Múltiplos lançamentos na *casapetloja.com*, *petsafi.com* e *doggos.com.br*.
+* **Bandanas e Cachorréis Têxteis:** Modelos esgotados em massa na *mykloandpet.com.br*.
+* **Kits e Roupinhas de Natal / Pijamas Pet:** Padrões em alta na *br-sparkpaws.com* e *casapetloja.com*.
+* **Rampas Reguláveis e Artigos de Mobilidade:** A *velupet.com* lançou a *Rampa Pet de Madeira Regulável* (R$ 997,0) e *Kits de Mobilidade* (R$ 290,9 a R$ 848,9), sinalizando espaço para alto tíquete.
+
+---
+
+### 4. Alertas (Preços, Estoques e Lançamentos)
+
+* **Aumento de Preços Detectado:** A *br-sparkpaws.com* reajustou para cima os preços de quase toda a linha de pijamas natalinos (ex: *Dog Christmas Pajama - Frosty Night* foi de $18.99 para $19.99; *Human Pajama Top - Frosty Night* foi de $27.99 para $29.99). Na *shopcao.com.br*, o snack *Quatree Snacks 500g* subiu de R$ 29.9 para R$ 33.9. *(Nota: Não houve registros de queda de preço nas últimas 48h)*.
+* **Esgotamentos Relevantes:**
+  * *mykloandpet.com.br*: Esgotou toda a linha *CACHORREL PARA PET* (4 modelos).
+  * *pelsbarn.com*: Esgotou o *Headrest Restraint Seatbelt*.
+  * *br-sparkpaws.com*: Esgotou o *Peitoral Grab & Go*, o *Knit Pom Pom Dog Beanie Hat - Santa*, casacos de inverno (*Quilted Classic Winter Coat*) e suéteres de fleece.
+* **Lançamentos de Alto Tíquete:**
+  * *velupet.com*: Lançou a *Rampa Pet de Madeira Regulável* por R$ 997,0 e o *Kit Mobilidade Total* por R$ 848,9.
+  * *casapetloja.com*: Lançou brinquedos interativos na faixa de R$ 239,9 a R$ 249,9 (*Brinquedo Pet Esquilinho em Movimento* e *Tartaruga Saltitante*).
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 152
-- shopcao.com.br: produto removido — 5 Bifinhos Quatree Snacks para Cães 60g — Escolha o Sabor (5.9 → )
-- br-sparkpaws.com: esgotou — Knit Dog Sweater - Classic Polka Dot (True → False)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Magenta (False → True)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Black (True → False)
-- br-sparkpaws.com: voltou ao estoque — Knit Pom Pom Dog Beanie Hat - Santa (False → True)
-- br-sparkpaws.com: voltou ao estoque — Human Pajama Pants - Frosty Night (False → True)
-- br-sparkpaws.com: esgotou — Human Pajama Pants - Candy Cane (True → False)
-- br-sparkpaws.com: esgotou — Human Pajama Top - Candy Cane (True → False)
-- br-sparkpaws.com: voltou ao estoque — Human Pajama Top - Green and Red Plaid (False → True)
-- br-sparkpaws.com: esgotou — Christmas Pajama Pants - Gingerbread Man (True → False)
-- br-sparkpaws.com: esgotou — Dog Christmas Pajama - Candy Cane (True → False)
-- br-sparkpaws.com: voltou ao estoque — Dog Sweater - Penguins (False → True)
-- br-sparkpaws.com: voltou ao estoque — Chapéu Pompom Humano - Caleidoscópio (False → True)
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater (17.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Retro Christmas (18.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Letters to Santa (17.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Howdy Holidays (18.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Ribbon Bow (18.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Holly Bow (20.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Nutcracker Ballet (18.99 → )
-- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Snow Day Village (18.99 → )
-- br-sparkpaws.com: produto removido — Dog Christmas Pajamas (17.99 → )
-- br-sparkpaws.com: produto removido — Christmas Human Pajama Pants (26.99 → )
-- br-sparkpaws.com: produto removido — Christmas Human Pajama Top (26.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Teddy Christmas (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Teddy Christmas (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Red Bows (26.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Red Bows (26.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Merry Penguins (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Merry Penguins (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Ribbons (26.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Ribbons (26.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Retro Santa (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Retro Santa (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Mistletoe Night (31.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Mistletoe Night (31.99 → )
-- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Teddy Christmas (18.99 → )
+Mudanças nas lojas (últimas 48h): 118
+- pelsbarn.com: esgotou — Headrest Restraint Seatbelt for Extra Safety (True → False)
+- mykloandpet.com.br: esgotou — CACHORREL PARA PET RED 2.0 (True → False)
+- mykloandpet.com.br: esgotou — CACHORREL PARA PET COLORS (True → False)
+- mykloandpet.com.br: esgotou — CACHORREL PARA PET LOLLIPOP POLENTINHA (True → False)
+- mykloandpet.com.br: esgotou — CACHORREL PARA PET HAWKINS (True → False)
+- shopcao.com.br: preço mudou — Quatree Snacks 500g (29.9 → 33.9)
+- shopcao.com.br: produto removido — Anti-Hipertensivo Avert Becordil 5mg - 30 Comprimidos (96.9 → )
+- shopcao.com.br: produto removido — Pomada Panolog - 15 mL (121.9 → )
+- br-sparkpaws.com: esgotou — SPARK Suéter para Cães de Fleece Macio com Zíper - (True → False)
+- br-sparkpaws.com: esgotou — SPARK Suéter para Cães de Fleece Macio com Zíper - (True → False)
+- br-sparkpaws.com: esgotou — SPARK Suéter para Cães de Fleece Macio com Zíper - (True → False)
+- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Red (True → False)
+- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Magenta (True → False)
+- br-sparkpaws.com: esgotou — Quilted Classic Winter Coats (True → False)
+- br-sparkpaws.com: esgotou — Knit Pom Pom Dog Beanie Hat - Santa (True → False)
+- br-sparkpaws.com: preço mudou — Human Pajama Top - Frosty Night (27.99 → 29.99)
+- br-sparkpaws.com: preço mudou — Christmas Pajama Pants - Winter Wonderland (29.99 → 31.99)
+- br-sparkpaws.com: preço mudou — Christmas Pajama Top - Winter Wonderland (29.99 → 31.99)
+- br-sparkpaws.com: preço mudou — Human Pajama Pants - Green and Red Plaid (24.99 → 26.99)
+- br-sparkpaws.com: preço mudou — Human Pajama Top - Green and Red Plaid (25.99 → 27.99)
+- br-sparkpaws.com: preço mudou — Christmas Pajama Pants - Gingerbread Man (35.99 → 37.99)
+- br-sparkpaws.com: preço mudou — Christmas Pajama Top - Gingerbread Man (29.99 → 31.99)
+- br-sparkpaws.com: preço mudou — Christmas Pajama Pants - Mistletoe (26.99 → 28.99)
+- br-sparkpaws.com: preço mudou — Christmas Pajama Top - Mistletoe (24.99 → 26.99)
+- br-sparkpaws.com: preço mudou — Christmas Human Pajama Pants (24.99 → 26.99)
+- br-sparkpaws.com: preço mudou — Christmas Human Pajama Top (24.99 → 26.99)
+- br-sparkpaws.com: esgotou — Peitoral Grab & Go (True → False)
+- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Frosty Night (18.99 → 19.99)
+- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Candy Cane (21.99 → 22.99)
+- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Santa and Rudolph (16.99 → 17.99)
+- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Gingerbread Man (18.99 → 20.99)
+- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Mistletoe (16.99 → 17.99)
+- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Winter Wonderland (18.99 → 19.99)
+- br-sparkpaws.com: preço mudou — Pijama de Cachorro - Xadrez Verde e Vermelho (18.99 → 20.99)
+- br-sparkpaws.com: esgotou — Everglade Skydye Human Hoodie (True → False)
+- br-sparkpaws.com: esgotou — Dog Sweater - Penguins (True → False)
+- br-sparkpaws.com: esgotou — Conjunto de Coleira Tática para Cachorros - Cone de Neve (2"/5cm) (True → False)
+- br-sparkpaws.com: esgotou — Coleira Tática para Cachorros - Cone de Neve (2"/5cm) (True → False)
+- br-sparkpaws.com: produto removido — Human Pajama Pants - Candy Cane (29.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Top - Candy Cane (29.99 → )
 
 Produtos lançados nos últimos 30 dias: 29
 - pelsbarn.com | Luxurious Blanket | R$/US$ 34.0 | https://pelsbarn.com/products/luxurious-blanket
