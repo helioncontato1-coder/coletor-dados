@@ -1,6 +1,6 @@
 {
  "lojas_shopify": {
-  "quando": "2026-12-12 08:17",
+  "quando": "2026-12-12 15:38",
   "pethonesty.com": "erro: HTTP Error 403: Forbidden",
   "pelsbarn.com": "erro: HTTP Error 403: Forbidden",
   "bestfriendsbysheri.com": "erro: HTTP Error 403: Forbidden",
@@ -33,7 +33,7 @@
   "zupetbrasil.com": "erro: <urlopen error [Errno -2] Name or service not known>"
  },
  "mercadolivre": {
-  "quando": "2026-12-12 08:17",
+  "quando": "2026-12-12 15:38",
   "cama canguru cachorro": "recusado HTTP 403"
  }
 }
