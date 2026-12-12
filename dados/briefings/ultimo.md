@@ -1,104 +1,111 @@
-# Briefing de tendências — 2026-12-11
+# Briefing de tendências — 2026-12-12
 
-Gerado em 2026-12-11 08:01 (Brasília). Modelo: models/gemini-3.5-flash
+Gerado em 2026-12-12 08:18 (Brasília). Modelo: models/gemini-3.5-flash
 
 ## Análise do estrategista
 
 **BRIEFING DE TENDÊNCIAS E OPORTUNIDADES — HELION**  
 **Para:** Diretor de Marketing  
 **De:** Estrategista de Tendências  
+**Assunto:** Análise de Inteligência de Concorrência (Dados de Mercado)
 
 ---
 
-### 1. Tendências Observadas nos Concorrentes
-
-*   **Forte Aposta no Vestuário de Natal e Moda Combinada:** As lojas estão abastecendo o catálogo com peças natalinas e moda inverno/conforto. A *casapetloja.com* lançou 5+ itens temáticos (ex: *Gorro Pet Rena*, *Vestido Pet Merry Christmas*), enquanto a *br-sparkpaws.com* movimentou estoques de pijamas e hoodies (*Christmas Pajama Top*, *Essential Dog Hoodie 3-pack*).
-*   **Brinquedos Interativos de Movimento Autônomo:** Alta frequência de lançamentos focados em entretenimento independente para pets. Destaques para o *Brinquedo Pet Esquilinho em Movimento* (*casapetloja.com*), *Brinquedo Interativo com Movimento Automático e Penas* (*petsafi.com*) e *Bola Saltitante com LED* (*doggos.com.br*).
-*   **Linha de Saúde, Idosos e Mobilidade (Kits Premium):** A *velupet.com* lançou uma linha robusta para cuidados físicos e mobilidade, oferecendo desde itens avulsos (*Rampa Pet de Madeira Regulável*, *Arnês de Apoio*) até combos de alto valor como o *Kit Mobilidade Total* (R$ 848,90).
-*   **Personalização e Estética da Casa:** Crescimento de produtos customizáveis e de higiene com apelo visual, como o *Comedouro Duna Personalizado* (*manuka4patas.com.br*) e a *Caixa de Areia com Peneira e Borda Alta* (*velupet.com*).
-
----
-
-### 2. Ângulos de Conteúdo para o Instagram (Tráfego Pago & Orgânico)
-
-1.  **"Look de Natal + Fotos em Família" (Compra por Emoção):**  
-    *   *Formato:* Reels dinâmico/UGC.  
-    *   *Conceito:* Mostrar o pet vestido para as festas de fim de ano (inspirado nos lançamentos da *casapetloja.com* e pijamas da *br-sparkpaws.com*). Usar gatilhos de "membro da família" para gerar compras por impulso.
-2.  **"Seu Pet Esgotado de Tanto Brincar" (Demostração Visual de Brinquedos Autônomos):**  
-    *   *Formato:* Vídeo de reação do pet com brinquedos que se mexem sozinhos.  
-    *   *Conceito:* Focar na dor do dono que trabalha fora e precisa distrair o cão/gato (aproveitando o gancho do *Esquilinho em Movimento* e da *Bola Saltitante com LED*).
-3.  **"Seu Cãozinho Já Sente Dor ao Subir no Sofá?" (Gatilho de Cuidado/Empatia):**  
-    *   *Formato:* Carrossel educativo + Vídeo demonstrativo.  
-    *   *Conceito:* Alertar sobre problemas articulares e apresentar soluções de acessibilidade (baseado na tendência da *velupet.com* com rampas e kits de mobilidade).
+### 1. Tendências Observadas nos Dados
+1. **Corrida Comercial de Natal (Vestuário Temático e Par Matching):**  
+   Forte demanda por vestuário natalino, com esgotamento massivo na `br-sparkpaws.com` de pijamas para cães e kits combinados para humanos (modelos *Frosty Night*, *Winter Wonderland*, *Santa and Rudolph*, *Gingerbread Man* e *Xadrez Verde e Vermelho*). A `mykloandpet.com.br` e a `casapetloja.com` também estão entrando forte no nicho com lançamentos como a *Camiseta Hello Natalina* e o *Gorro Pet Rena*.
+2. **Brinquedos Interativos, de Movimento e Antiestresse:**  
+   Lançamentos focados em estímulo físico/mental autônomo, como o *Brinquedo Pet Esquilinho em Movimento* e *Tartaruga Saltitante* (`casapetloja.com`), a *Bola Saltitante com LED* e *Tigela de Lamber* (`doggos.com.br`), além do *Brinquedo Interativo com Movimento Automático para Gatos* (`petsafi.com`). O esgotamento do *Soothing Lick Mat* na `pelsbarn.com` reforça a procura por itens antiestresse.
+3. **Segurança e Utilitários de Passeio/Viagem:**  
+   Busca por itens funcionais de transporte e passeio. A `pelsbarn.com` teve seu *Headrest Restraint Seatbelt* (cinto de segurança) esgotado, enquanto a `velupet.com` lançou recentemente o *Cinto de Segurança Pet para Carro*, a *Garrafa de Água Portátil de Inox* e o *Arnês de Apoio e Elevação*.
+4. **Proteção Climática em Alta:**  
+   Aumento na precificação e giro de itens de proteção contra chuva/frio na `br-sparkpaws.com`, com reajuste para cima na linha de capas de chuva e esgotamento de casacos pesados e roupões de secagem rápida.
 
 ---
 
-### 3. Produtos para Pesquisar Fornecedor Nacional (Dropshipping/Estoque Nacional)
-
-*   **Brinquedo Interativo com Movimento Automático / Penas:** Alta demanda visual para anúncios no Instagram (*petsafi.com* / *casapetloja.com*).
-*   **Cortador de Unhas Pet com LED e Lixa:** Item funcional de solução de dor lançado pela *estilopata.com* (R$ 119,00).
-*   **Caixa de Areia para Gatos com Peneira e Borda Alta:** Produto de utilidade de alto valor percebido lançado pela *velupet.com* (R$ 265,90).
-*   **Tigela de Lamber / Comedouro Interativo com Bolinha:** Produto focado em bem-estar lançado pela *doggos.com.br* (R$ 147,00).
+### 2. 3 Ângulos de Conteúdo para o Instagram (Foco em Compra por Emoção/Impulso)
+1. **Ângulo "Look de Natal Família + Pet" (Apelo Emocional/Fofura):**  
+   *Abordagem:* Mostrar a preparação para as fotos de fim de ano usando roupinhas e pijamas temáticos de Natal. Explorar o desejo de incluir o pet nas festas (aproveitando o gancho do esgotamento desse nicho na concorrência).
+2. **Ângulo "Segurança em Primeiro Lugar na Viagem de Fim de Ano" (Problema x Solução):**  
+   *Abordagem:* Vídeo no formato de alerta mostrando os perigos de transitar com o pet solto no carro e apresentando o cinto de segurança de encosto/engate e garrafas portáteis de água.
+3. **Ângulo "Pet Entediado ou Ansioso? Solução sem Gastar Sua Energia" (Demonstração Visual):**  
+   *Abordagem:* Reels focado no apelo "antes e depois" mostrando brinquedos eletrônicos com movimento automático/LED ou tigelas/tapetes de lamber que mantêm o cão/gato ocupado sozinho.
 
 ---
 
-### 4. Alertas (Preços, Estoques e Lançamentos)
+### 3. Produtos para Pesquisar Fornecedor no Brasil (Mineração Drop/Pronta Entrega)
+* **Cinto de Segurança Pet para Carro / Encosto de Cabeça** (Esgotado na `pelsbarn.com` e lançado na `velupet.com`).
+* **Tigela ou Tapete de Lamber Antiestresse** (Esgotado na `pelsbarn.com` e lançado na `doggos.com.br`).
+* **Brinquedos Interativos Automatizados (Movimento/LED/Penas)** (Modelos lançados na `doggos.com.br`, `petsafi.com` e `casapetloja.com`).
+* **Roupinhas e Pijamas Natalinos** (Itens esgotados na `br-sparkpaws.com` e lançados na `mykloandpet.com.br` e `casapetloja.com`).
+* **Cortador de Unhas Pet com LED e Lixa** (Lançado na `estilopata.com`).
 
-*   **Preços Caindo (Queima / Promoções):**  
-    *   `br-sparkpaws.com`: Baixou o preço de diversos kits *Essential Dog Hoodie (3-pack)* (ex: de R$ 49.25 para R$ 46.61 e R$ 51.89 para R$ 49.25) e pijamas de Natal como o *Dog Christmas Pajama - Frosty Night* (R$ 19.99 → R$ 18.99).
-*   **Preços Subindo:**  
-    *   `br-sparkpaws.com`: Aumentou o kit de sapatos *365 All-Season Dog Shoe 4PC Set* (R$ 27.99 → R$ 33.99), *Reversible Sherpa Jackets* (R$ 28.99 → R$ 30.99) e os gorros *Knit Pom Pom Dog Beanie Hat* (R$ 13.99 → R$ 14.99).
-*   **Estoque Esgotado / Alta Rotatividade:**  
-    *   `viupet.com.br`: Esgotou o estoque de *5 Varetinhas De Matatabi*.  
-    *   `br-sparkpaws.com`: Esgotou o *Quilted Classic Winter Coat - Magenta* e o *Human Pajama Top - Green and Red Plaid*.
-*   **Reposição Relevante:**  
-    *   `manuka4patas.com.br`: Voltou ao estoque o *KIT NEUTRALIZADOR DE ODORES (Lavanda, Figo e Limão Siciliano)*.
+---
+
+### 4. Alertas da Concorrência
+
+* **Preços Caindo (Descontos na `casapetloja.com`):**
+  * *Brinquedo Simulador Passarinho Pet Lix:* De R$ 199,9 por R$ 189,9.
+  * *Ursinho com Batimentos Coração Acalma:* De R$ 259,9 por R$ 249,9.
+  * *Brinquedo Eletrônico Lagosta:* De R$ 249,9 por R$ 219,9.
+
+* **Preços Subindo (`br-sparkpaws.com`):**
+  * *Capa de chuva para cachorro Breatheshield™* (várias cores, como Amarelo Mostarda, Rosa Marinho, Teal White Purple e Neon Orange): Aumento de R$ 29,99 para R$ 33,99.
+
+* **Esgotando / Esgotados Recentes:**
+  * `br-sparkpaws.com`: Esgotou a linha inteira de pijamas de Natal (modelos *Frosty Night*, *Winter Wonderland*, *Santa and Rudolph*, *Gingerbread Man*, *Mistletoe*, *Xadrez Verde e Vermelho*), o *10 Minute Dry Dog Bathrobe* e a jaqueta *Workdog Insulated Utility Jacket*.
+  * `pelsbarn.com`: Esgotou o *Headrest Restraint Seatbelt for Extra Safety* e o *Soothing Lick Mat*.
+
+* **Lançamentos Relevantes:**
+  * `br-sparkpaws.com`: Novos modelos de *Christmas Dog Hoodie* (*Candy Trees* por R$ 16,99; *Holiday Cheer* por R$ 18,99; *Gingerbread* por R$ 20,99).
+  * `mykloandpet.com.br`: *Camiseta Para Pet Hello Natalina* (R$ 112,0).
+  * `velupet.com`: *Rampa Pet de Madeira Regulável* (R$ 997,0), *Arnês de Apoio e Elevação* (R$ 357,9) e *Garrafa de Água Portátil de Inox* (R$ 137,0).
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 106
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Purple Taupe, Midnight Blue, Crimson Red (49.25 → 46.61)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Burgundy, Dusty Pink, Black (51.89 → 49.25)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Slate Blue, Dusty Pink, Purple Taupe (50.13 → 47.49)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Black, Midnight Blue, Crimson Red (50.13 → 47.49)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Crimson Red (50.13 → 47.49)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Midnight Blue (50.13 → 47.49)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Black (50.13 → 47.49)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Purple Taupe (47.49 → 44.85)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Dusty Pink (52.77 → 50.13)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Slate Blue (50.13 → 47.49)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Burgundy (52.77 → 50.13)
-- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Teal (50.13 → 47.49)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Magenta (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coats (True → False)
-- br-sparkpaws.com: preço mudou — Knit Pom Pom Dog Beanie Hat - Santa (13.99 → 14.99)
+Mudanças nas lojas (últimas 48h): 66
+- br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Black (False → True)
 - br-sparkpaws.com: voltou ao estoque — Human Pajama Top - Green and Red Plaid (False → True)
-- br-sparkpaws.com: voltou ao estoque — Workdog Insulated Utility Jacket - Brown (False → True)
-- br-sparkpaws.com: preço mudou — Reversible Sherpa Jackets (28.99 → 30.99)
-- br-sparkpaws.com: preço mudou — Reversible Sherpa Jacket - Purple and Blue (28.99 → 30.99)
-- br-sparkpaws.com: preço mudou — Reversible Sherpa Jacket - Grey and Black (28.99 → 30.99)
-- br-sparkpaws.com: preço mudou — Reversible Jacket - Green and Orange (28.99 → 30.99)
-- br-sparkpaws.com: preço mudou — Knit Pom Pom Dog Beanie Hat - Salt and Pepper (13.99 → 14.99)
-- br-sparkpaws.com: preço mudou — Gorro de tricô pom pom para cachorro - Caleidoscópio (13.99 → 14.99)
-- br-sparkpaws.com: preço mudou — Gorro de tricô pom pom para cachorro - Roxo e lavanda (13.99 → 14.99)
-- br-sparkpaws.com: preço mudou — Gorro de tricô pom pom para cachorro - Glacê Pastel (13.99 → 14.99)
-- br-sparkpaws.com: preço mudou — Chapéu(s) de gorro para cachorro com pompom de malha - Multi (13.99 → 14.99)
-- viupet.com.br: esgotou — 5 Varetinhas De Matatabi (True → False)
-- shopcao.com.br: preço mudou — Ração Premier Nutrição Clínica Obesidade Para Cães Adultos Raças Pequenas 2kg (103.9 → 105.9)
-- manuka4patas.com.br: voltou ao estoque — KIT NEUTRALIZADOR DE ODORES | Lavanda, Figo e Limão Siciliano (False → True)
-- br-sparkpaws.com: preço mudou — Human Pajama Top - Frosty Night (29.99 → 27.99)
-- br-sparkpaws.com: preço mudou — Christmas Pajama Top - Winter Wonderland (31.99 → 29.99)
+- br-sparkpaws.com: esgotou — Workdog Insulated Utility Jacket - Brown (True → False)
+- pelsbarn.com: esgotou — Headrest Restraint Seatbelt for Extra Safety (True → False)
+- pelsbarn.com: esgotou — Soothing Lick Mat (vet recommended) (True → False)
+- casapetloja.com: preço mudou — Brinquedo Simulador Passarinho Pet Lix (199.9 → 189.9)
+- casapetloja.com: preço mudou — Ursinho com Batimentos Coração Acalma (259.9 → 249.9)
+- casapetloja.com: preço mudou — Brinquedo Eletrônico Lagosta (249.9 → 219.9)
+- br-sparkpaws.com: esgotou — ThermoSonic Winter Jacket - Black (True → False)
 - br-sparkpaws.com: esgotou — Human Pajama Top - Green and Red Plaid (True → False)
-- br-sparkpaws.com: preço mudou — Christmas Pajama Top - Gingerbread Man (31.99 → 29.99)
-- br-sparkpaws.com: preço mudou — Dog Christmas Pajama - Frosty Night (19.99 → 18.99)
-- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set (27.99 → 33.99)
-- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Green Brown (27.99 → 33.99)
-- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Blue (27.99 → 33.99)
-- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Purple (27.99 → 33.99)
-- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Teal (27.99 → 33.99)
-- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Pink (27.99 → 33.99)
+- mykloandpet.com.br: produto novo — CAMISETA PARA PET HELLO NATALINA ( → 112.0)
+- br-sparkpaws.com: produto novo — Christmas Dog Hoodie - Candy Trees ( → 16.99)
+- br-sparkpaws.com: produto novo — Christmas Dog Hoodie - Holiday Cheer ( → 18.99)
+- br-sparkpaws.com: produto novo — Christmas Dog Hoodie - Gingerbread ( → 20.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cachorro Breatheshield™ - Teal White Purple (29.99 → 33.99)
+- br-sparkpaws.com: esgotou — Human Pajama Top - Frosty Night (True → False)
+- br-sparkpaws.com: esgotou — Christmas Pajama Pants - Winter Wonderland (True → False)
+- br-sparkpaws.com: esgotou — Christmas Pajama Top - Winter Wonderland (True → False)
+- br-sparkpaws.com: esgotou — Human Pajama Pants - Green and Red Plaid (True → False)
+- br-sparkpaws.com: esgotou — Christmas Pajama Top -  Santa and Rudolph (True → False)
+- br-sparkpaws.com: esgotou — Christmas Pajama Top - Gingerbread Man (True → False)
+- br-sparkpaws.com: esgotou — Dog Christmas Pajama - Frosty Night (True → False)
+- br-sparkpaws.com: esgotou — Dog Christmas Pajama - Santa and Rudolph (True → False)
+- br-sparkpaws.com: esgotou — Dog Christmas Pajama - Gingerbread Man (True → False)
+- br-sparkpaws.com: esgotou — Dog Christmas Pajama - Mistletoe (True → False)
+- br-sparkpaws.com: esgotou — Dog Christmas Pajama - Winter Wonderland (True → False)
+- br-sparkpaws.com: esgotou — Pijama de Cachorro - Xadrez Verde e Vermelho (True → False)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 33.99)
+- br-sparkpaws.com: esgotou — 10 Minute Dry Dog Bathrobe (True → False)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cachorro Breatheshield™ - Rosa marinho (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Capa de chuva para cães Breatheshield™ - Amarelo mostarda (29.99 → 33.99)
+- br-sparkpaws.com: preço mudou — Breatheshield™ Dog Raincoat - Neon Orange (29.99 → 33.99)
 
-Produtos lançados nos últimos 30 dias: 28
+Produtos lançados nos últimos 30 dias: 24
 - pelsbarn.com | Luxurious Blanket | R$/US$ 34.0 | https://pelsbarn.com/products/luxurious-blanket
 - pelsbarn.com | Luxurious Pillow | R$/US$ 29.0 | https://pelsbarn.com/products/luxe-pillow
 - casapetloja.com | Gorro Pet Rena | R$/US$ 115.9 | https://casapetloja.com/products/gorro-pet-rena
@@ -108,7 +115,6 @@ Produtos lançados nos últimos 30 dias: 28
 - casapetloja.com | Brinquedo Pet Interativo Saltitante Tartaruga | R$/US$ 239.9 | https://casapetloja.com/products/brinquedo-pet-interativo-saltitante-tartaruga
 - casapetloja.com | Roupinha Natalina Pet Pupy | R$/US$ 199.9 | https://casapetloja.com/products/roupinha-natalina-pet-pupy
 - casapetloja.com | Vestido Pet Christmas Pink Lace | R$/US$ 179.9 | https://casapetloja.com/products/vestido-pet-christmas-pink-lace
-- casapetloja.com | Vestido Pet Merry Christmas | R$/US$ 199.9 | https://casapetloja.com/products/vestido-pet-merry-christmas
 - petsafi.com | Brinquedo Interativo para Gatos com Movimento Automático e 2 Iscas com Penas | R$/US$ 78.9 | https://petsafi.com/products/brinquedo-interativo-para-gatos-com-movimento-automatico-e-2-iscas-com-penas
 - doggos.com.br | Tigela de Lamber com Bolinha para Cães | R$/US$ 147.0 | https://doggos.com.br/products/tigela-de-lamber-com-bolinha-para-caes
 - doggos.com.br | Brinquedo Bola Saltitante com LED para Cães | R$/US$ 97.0 | https://doggos.com.br/products/brinquedo-bola-saltitante-com-led-para-caes
@@ -119,9 +125,6 @@ Produtos lançados nos últimos 30 dias: 28
 - velupet.com | Garrafa de Água Portátil de Inox para Pets 285 ml – Com Tigela Acoplada | R$/US$ 137.0 | https://velupet.com/products/garrafa-agua-inox-pet
 - velupet.com | Cinto de Segurança Pet para Carro – Ajustável para Cães e Gatos | R$/US$ 107.0 | https://velupet.com/products/cinto-seguranca-pet-carro
 - velupet.com | Arnês de Apoio e Elevação para Cães – Ajuda para Levantar e Caminhar | R$/US$ 357.9 | https://velupet.com/products/arnes-apoio-elevacao-caes
-- velupet.com | Kit Mobilidade Total — Joelheira + Protetor de Patas + Arnês + Caminha Ortopédica | R$/US$ 848.9 | https://velupet.com/products/kit-mobilidade-total
-- velupet.com | Kit Mobilidade Ativa — Joelheira + Protetor de Patas + Arnês de Elevação | R$/US$ 504.9 | https://velupet.com/products/kit-mobilidade-ativa
-- velupet.com | Kit Mobilidade Essencial — Joelheira Ajustável + Protetor de Patas Antiderrapante | R$/US$ 290.9 | https://velupet.com/products/kit-mobilidade-essencial
 - manuka4patas.com.br | Comedouro Duna | Personalize o nome do seu Pet | R$/US$ 160.0 | https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet
 - manuka4patas.com.br | Placa com nome do Pet | R$/US$ 65.0 | https://manuka4patas.com.br/products/placa-com-nome-do-pet
 - manuka4patas.com.br | MIMO Cortador de Biscoito | R$/US$ 0.0 | https://manuka4patas.com.br/products/mimo-cortador-de-biscoito
