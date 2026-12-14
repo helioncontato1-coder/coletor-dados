@@ -1,4 +1,5 @@
 id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,tags,link
+15662381072610,Comedouro Urban | Personalize o nome do seu Pet,,160.0,215.0,,8,True,2026-12-14,"best seller, comedouro, comer",https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet-copia
 15623263584482,Comedouro Duna | Personalize o nome do seu Pet,,160.0,430.0,,30,True,2026-12-04,"best seller, comedouro, comer",https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet
 9253266227426,CONDICIONADOR AVEIA ORGÂNICA | Pele Sensível e Avermelhada,Animais e produtos para animais de estimação,117.0,117.0,,1,True,2026-07-07,"Aveia, hidratacao",https://manuka4patas.com.br/products/condicionador-aveia-organica-pele-sensivel-e-avermelhada
 15602317426914,Placa com nome do Pet,,65.0,155.0,195.0,3,True,2026-11-26,,https://manuka4patas.com.br/products/placa-com-nome-do-pet
@@ -67,7 +68,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 8888212259042,SHAMPOO HIDRATANTE,,167.0,167.0,,1,True,2025-05-12,"porai, Shampoo",https://manuka4patas.com.br/products/shampoo-hidratante
 8894174527714,"KIT NEUTRALIZADOR DE ODORES | Lavanda, Figo e Limão Siciliano",,681.0,681.0,820.0,1,True,2025-05-20,"kit, neutralizador, neutralizador casa",https://manuka4patas.com.br/products/kit-neutralizador-de-odores-lavanda-figo-e-limao-siciliano
 8894169219298,KIT NEUTRALIZADOR DE ODORES | Lavanda,Animais e produtos para animais de estimação,771.8,771.8,908.0,1,True,2025-05-20,"kit, neutralizador, neutralizador casa",https://manuka4patas.com.br/products/kit-neutralizador-de-odores-lavanda
-8894166827234,KIT FIGO | Banho a Seco e Hidratação,Animais e produtos para animais de estimação,194.6,194.6,216.0,1,True,2025-05-20,"Figo, kit, porai",https://manuka4patas.com.br/products/kit-figo-banho-a-seco-e-hidratacao
+8894166827234,KIT FIGO | Banho a Seco e Hidratação,Animais e produtos para animais de estimação,194.6,194.6,216.0,1,False,2025-05-20,"Figo, kit, porai",https://manuka4patas.com.br/products/kit-figo-banho-a-seco-e-hidratacao
 8892007416034,KIT BAUNILHA| Banho a Seco e Hidratação Argan,,194.6,194.6,216.0,1,True,2025-05-16,"argan, baunilha, kit",https://manuka4patas.com.br/products/kit-baunilha-banho-a-seco-e-hidratacao-argan
 8881870569698,KIT AMÊNDOA FRESCA COMPLETO | Pele Seca,Animais e produtos para animais de estimação,355.0,355.0,452.0,1,True,2025-05-01,"amendoa, kit",https://manuka4patas.com.br/products/kit-amendoa-fresca-completo-pele-seca
 8880368484578,KIT LAVANDA | Banho a Seco e Hidratação,Animais e produtos para animais de estimação,194.6,194.6,216.0,1,True,2025-04-27,"kit, Lavanda, Lavanda e Manteiga de Karité, porai",https://manuka4patas.com.br/products/kit-lavanda-banho-a-seco-e-hidratacao
@@ -180,7 +181,6 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7829892890850,COLÔNIA BAUNILHA,Animais e produtos para animais de estimação,127.0,127.0,127.0,1,True,2022-08-09,"argan, colonia",https://manuka4patas.com.br/products/colonia-baunilha
 7829858386146,COLÔNIA LAVANDA,Animais e produtos para animais de estimação,127.0,127.0,,1,True,2022-08-09,"colonia, lavanda, Lavanda e Manteiga de Karité",https://manuka4patas.com.br/products/colonia-lavanda
 7826390253794,HIDRATAÇÃO LAVANDA E MANTEIGA DE KARITÉ |Pele Normal a Seca,Animais e produtos para animais de estimação,90.95,90.95,107.0,1,True,2022-08-06,"hidratacao, Lavanda, Lavanda e Manteiga de Karité",https://manuka4patas.com.br/products/hidratacao-lavanda-e-manteiga-de-karite-pele-normal-a-seca
-7825434902754,BANHO A SECO FIGO | Neutralizador de Odores,Animais e produtos para animais de estimação,109.0,109.0,,1,True,2022-08-05,"Banho a Seco, Figo, porai",https://manuka4patas.com.br/products/banho-a-seco-figo-neutralizador-de-odores
 7825421107426,BANHO A SECO BAUNILHA | Pelos Longos,Animais e produtos para animais de estimação,87.2,87.2,109.0,1,True,2022-08-04,"argan, Banho a Seco, best seller",https://manuka4patas.com.br/products/banho-a-seco-baunilha
 7825403347170,BANHO A SECO AMÊNDOA FRESCA | Pele Seca,Animais e produtos para animais de estimação,109.0,109.0,,1,True,2022-08-04,"amêndoa, Amêndoa Fresca, Banho a Seco",https://manuka4patas.com.br/products/banho-a-seco-amendoa
 7825394729186,BANHO A SECO AVEIA ORGÂNICA | Pele Sensível,Animais e produtos para animais de estimação,124.0,124.0,,1,True,2022-08-04,"Aveia, Aveia Organica, Banho a Seco, best seller",https://manuka4patas.com.br/products/banho-a-seco-aveia-organica
