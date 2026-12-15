@@ -151,7 +151,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7220988379213,Resfriador De Lâminas Para Máquina de Tosa - 400 ml,Resfriador de Lâmina,44.9,44.9,64.15,1,True,2024-05-27,,https://viupet.com.br/products/resfriador-de-laminas-400ml
 7220988018765,Lubrificante de laminas 400ml,,48.9,48.9,69.85,1,True,2024-05-27,,https://viupet.com.br/products/lubrificante-de-laminas-400ml
 7220987658317,Banho A Seco CatDog Para Cães E Gatos 500ml Adulto e Filhote,,19.9,19.9,23.99,1,True,2024-05-27,,https://viupet.com.br/products/banho-a-seco-cat-dog-500ml
-7220987330637,Neutralizador De Odores Eco Active Cat Dog - 500ml,Higiene,28.9,28.9,33.99,1,True,2024-05-27,,https://viupet.com.br/products/neutralizador-de-odores-eco-active-500ml
+7220987330637,Neutralizador De Odores Eco Active Cat Dog - 500ml,Higiene,28.9,28.9,33.99,1,False,2024-05-27,,https://viupet.com.br/products/neutralizador-de-odores-eco-active-500ml
 7220986150989,Focinheira De Plástico,acessórios,28.79,46.39,0.0,4,True,2024-05-27,,https://viupet.com.br/products/focinheira-plast-p-caes-c-ajuste-g
 7220985790541,Brinquedo Osso De Borracha Maciça TR - Vermelho,Brinquedo,15.9,22.9,25.99,3,True,2024-05-27,,https://viupet.com.br/products/osso-brinqbone-g-vermelho
 7220983791693,Brinquedo Osso De Borracha Maciça TR - Azul,,15.9,22.9,25.99,3,True,2024-05-27,,https://viupet.com.br/products/osso-brinqbone-p-azul
@@ -214,7 +214,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7220961050701,Frasco Borrifador Pulverizador Leve - 500 ml,Borrifador,9.97,9.97,14.9,1,True,2024-05-27,,https://viupet.com.br/products/pulverizador-500ml-ref-99-1
 7220960821325,Brinquedo Para Pássaros Espelho Duplo,Brinquedo,47.25,47.25,0.0,1,True,2024-05-27,,https://viupet.com.br/products/bio-mix-espelho-duplo
 7220960755789,Bola Maciça - Rosa,Brinquedo,14.9,59.9,77.8,3,True,2024-05-27,,https://viupet.com.br/products/bola-borracha-macica-lisa-55mm-e-2
-7220960362573,Rasqueadeira Profissional Cabo em Madeira N.4,escova,17.9,17.9,26.99,1,True,2024-05-27,,https://viupet.com.br/products/rasqueadeira-cabo-mad-n-4
+7220960362573,Rasqueadeira Profissional Cabo em Madeira N.4,escova,17.9,17.9,26.99,1,False,2024-05-27,,https://viupet.com.br/products/rasqueadeira-cabo-mad-n-4
 7220959674445,Bio mix calcio grande c/18 unid,Ração,46.14,46.14,0.0,1,True,2024-05-27,,https://viupet.com.br/products/bio-mix-calcio-grande-c-18-unid
 7220959445069,Brinquedo Interativo e Comedouro Tapete de Lamber - Verde,,49.9,119.9,191.8,3,True,2024-05-27,,https://viupet.com.br/products/labirinto-peq-verde
 7220959281229,Escova Dupla Face Cabo Madeira Para Cães e Gato,escova,19.9,19.9,22.99,1,True,2024-05-27,,https://viupet.com.br/products/escova-dupla-face-cabo-mad
