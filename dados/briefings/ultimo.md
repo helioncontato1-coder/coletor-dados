@@ -1,122 +1,50 @@
-# Briefing de tendências — 2026-12-16
+# Briefing de tendências — 2026-12-17
 
-Gerado em 2026-12-16 06:37 (Brasília). Modelo: models/gemini-3.5-flash
-
-## Análise do estrategista
-
-Aqui está o briefing estratégico com base nos dados das últimas 48 horas e lançamentos recentes dos concorrentes:
-
----
-
-### **BRIEFING ESTRATÉGICO DE TENDÊNCIAS – HELION**
-
-**Para:** Diretor de Marketing  
-**De:** Estrategista de Tendências  
-
----
-
-### **1. 4 Tendências Identificadas nos Dados**
-
-1. **Itens Temáticos de Fim de Ano e Natal em Alta Demanda:**
-   * A *br-sparkpaws.com* teve vários itens natalinos esgotados rapidamente (*Knit Pom Pom Dog Beanie Hat - Santa*, *Christmas Pajama Pants - Santa and Rudolph*, *Christmas Pajama Pants - Gingerbread Man*).
-   * A *casapetloja.com* lançou o *Gorro Pet Rena* (R$ 115,90) e a *Roupinha Natalina Pet Pupy* (R$ 199,90), enquanto a *topetudo.com* lançou o *Kit Especial de Natal Topad®* (R$ 199,00).
-
-2. **Brinquedos Interativos, Saltitantes e com Movimento:**
-   * Crescimento nos lançamentos de brinquedos que se movem ou pulam sozinhos. Ex: *Brinquedo Tartaruga Pula-Pula de Pelúcia para Cães* (R$ 267,00 na *doggos.com.br*), *Brinquedo Pet Esquilinho em Movimento* (R$ 249,90 na *casapetloja.com*), *Brinquedo Interativo Saltitante Little Monsters* (R$ 249,90 na *casapetloja.com*) e *Brinquedo Interativo para Gatos com Movimento Automático* (R$ 78,90 na *petsafi.com*).
-
-3. **Soluções Anti-Ansiedade e Proteção Acústica/Sensorial:**
-   * Produtos focados no bem-estar e redução do estresse do pet. A *casapetloja.com* reduziu o preço do *Protetor Auditivo Pet Serenity - Fogos e Barulhos*; a *estilopata.com* lançou o *Protetor de Orelha Pet* (R$ 99,90); a *br-sparkpaws.com* repôs o *Moletom calmante de ansiedade Fluffdreams™*; e a *pelsbarn.com* lançou os *Calming Chews* (R$ 49,00).
-
-4. **Kits Práticos de Estética, Higiene e Itens Personalizados:**
-   * A *estilopata.com* apostou em praticidade com a *Escova Secadora Pet 2 em 1* (R$ 147,90) e o *Cortador de Unhas Pet com LED e Lixa* (R$ 119,00). Já a *manuka4patas.com.br* investiu na linha personalizada (*Comedouro Urban / Duna - Personalize o nome do seu Pet* a R$ 160,00) e repôs estoque da linha *KIT LAVANDA* de Banho a Seco.
-
----
-
-### **2. 3 Ângulos de Conteúdo para o Instagram**
-
-* **Ângulo 1 (Alívio de Estresse / Fim de Ano sem Pânico):**  
-  * **Foco:** Proteção auditiva e roupas calmantes para o período de fogos e festas.  
-  * **Gancho:** Mostrar a reação dos pets a barulhos altos e posicionar o protetor de orelha/auditivo ou moletons calmantes como indispensáveis para o bem-estar da família no final do ano.
-
-* **Ângulo 2 (Entretenimento "Gasta-Energia" Automático):**  
-  * **Foco:** Brinquedos interativos saltitantes/em movimento.  
-  * **Gancho:** Vídeos estilo "POV: Seu pet tentando entender o brinquedo que pula sozinho". Destacar como o brinquedo mantém o cão/gato entretido sem que o dono precise ficar jogando a bolinha.
-
-* **Ângulo 3 (Grooming / Spa em Casa de Forma Prática):**  
-  * **Foco:** Escova secadora 2 em 1 e cortador de unha com LED.  
-  * **Gancho:** Conteúdo demonstrativo mostrando a facilidade e segurança de secar e cuidar das unhas do pet em casa sem cortar a sabugo (destacando a luz LED) e economizando com pet shop.
-
----
-
-### **3. Produtos para Pesquisar Fornecedor no Brasil (Potencial de Venda por Impulso)**
-
-1. **Brinquedos Pelúcia/Saltitantes Interativos** (ex.: Tartaruga Pula-Pula, Esquilinho em Movimento ou Bola com LED).
-2. **Protetores Auditivos / Abafadores de Orelha para Pets** (focado no apelo de proteção contra barulhos/fogos).
-3. **Escova Secadora Pet 2 em 1** e **Cortador de Unhas com Guia de LED**.
-4. **Bolsa Canguru para Transporte Pet** (ex.: *Bolsa Canguru Pet Confort Hug*, lançada a R$ 199,90 na *casapetloja.com*).
-
----
-
-### **4. Alertas de Mercado**
-
-* **Preço Caindo:**  
-  * *casapetloja.com*: *Protetor Auditivo Pet Serenity - Fogos e Barulhos* caiu de R$ 119,90 para R$ 109,90.
-
-* **Preços Subindo (Aumento de Margem no Mercado):**  
-  * *akoldog.com.br*: *Tapete Higiênico 60x80* subiu de R$ 139,90 para R$ 149,90 (e o Kit 8 foi de R$ 899,00 para R$ 959,00).  
-  * *shopcao.com.br*: Aumentou preços das rações Golden Formula (ex.: 1kg subiu de R$ 23,90 para R$ 25,90).
-
-* **Itens Esgotados / Alta Rotatividade:**  
-  * *br-sparkpaws.com*: Esgotou *Knit Dog Sweater - Mini Ditsy*, *Knit Pom Pom Dog Beanie Hat - Santa*, *Christmas Pajama Pants (Santa & Rudolph / Gingerbread Man)* e *Daisy Human Hoodie - Green*.  
-  * *manuka4patas.com.br*: Esgotou o *KIT FIGO | Banho a Seco e Hidratação* (e removeu o item *BANHO A SECO FIGO*).
-
-* **Lançamentos Relevantes para Ficar de Olho:**  
-  * *velupet.com*: Lançou a *Caixa Secadora para Pets* (R$ 309,00) e a *Rampa Pet de Madeira Regulável* (R$ 997,00).  
-  * *doggos.com.br*: Lançou a *Tigela de Lamber com Bolinha para Cães* (R$ 147,00).
+Gerado em 2026-12-16 22:54 (Brasília). Modelo: sem IA (só números)
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 188
-- casapetloja.com: preço mudou — Protetor Auditivo Pet Serenity - Fogos e Barulhos (119.9 → 109.9)
-- doggos.com.br: produto novo — Brinquedo Tartaruga Pula-Pula de Pelúcia para Cães ( → 267.0)
-- manuka4patas.com.br: voltou ao estoque — KIT LAVANDA | Banho a Seco e Hidratação (False → True)
-- manuka4patas.com.br: voltou ao estoque — KIT LAVANDA COMPLETO | Pele Normal (False → True)
-- manuka4patas.com.br: voltou ao estoque — BANHO A SECO LAVANDA | Pele Normal e Seca (False → True)
-- br-sparkpaws.com: esgotou — Knit Dog Sweater - Mini Ditsy (True → False)
+Mudanças nas lojas (últimas 48h): 179
+- casapetloja.com: produto novo — Bolsa Canguru Pet Confort Hug ( → 199.9)
+- topetudo.com: produto novo — Kit Especial de Natal Topad® | 2 Pacotes de Tapetes Higiênicos (60 Unidades) + Brinquedo Grátis ( → 199.0)
+- velupet.com: produto novo — Cadeira de Rodas para Cães com Patas Dianteiras Fracas – Ajustável e Leve ( → 1937.0)
+- velupet.com: produto novo — Caixa Secadora para Pets – Secagem Rápida e Sem Estresse para Gatos e Cães ( → 309.0)
+- shopcao.com.br: preço mudou — FerroFood Suspensão 15ML (26.9 → 28.9)
+- shopcao.com.br: preço mudou — Antibiótico Coveli em Spray Neodexa  74 g (99.9 → 96.9)
+- shopcao.com.br: preço mudou — Ração Alcon Ciclídeos Grânulos - 30g (17.9 → 19.9)
+- shopcao.com.br: preço mudou — Ração Alcon Para Répteis Reptolife - 270g (107.9 → 102.9)
+- br-sparkpaws.com: esgotou — Human Pajama Top - Reindeers (True → False)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Purple Taupe, Midnight Blue, Crimson Red (46.61 → 43.97)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Burgundy, Dusty Pink, Black (49.25 → 45.73)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Slate Blue, Dusty Pink, Purple Taupe (47.49 → 43.97)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Black, Midnight Blue, Crimson Red (47.49 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Crimson Red (47.49 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Midnight Blue (47.49 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Black (47.49 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Purple Taupe (44.85 → 42.21)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Dusty Pink (50.13 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Slate Blue (47.49 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Burgundy (50.13 → 47.49)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Teal (47.49 → 44.85)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Midnight Blue, Crimson Red (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Black, Midnight Blue (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Crimson Red (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Midnight Blue (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Black (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue, Purple Taupe (31.48 → 29.68)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue, Dusty Pink (33.28 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue, Burgundy (33.28 → 31.48)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Teal, Burgundy (33.28 → 31.48)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Purple Taupe (30.58 → 28.78)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Dusty Pink (34.18 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Slate Blue (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Burgundy (34.18 → 32.38)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (3-pack) - Teal, Slate Blue, Burgundy (48.37 → 45.73)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Teal, Slate Blue (32.38 → 30.58)
+- br-sparkpaws.com: preço mudou — Essential Dog Hoodie (2-pack) - Teal (32.38 → 30.58)
 - br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: esgotou — Knit Pom Pom Dog Beanie Hat - Santa (True → False)
-- br-sparkpaws.com: esgotou — Christmas Pajama Pants -  Santa and Rudolph (True → False)
-- br-sparkpaws.com: esgotou — Christmas Pajama Pants - Gingerbread Man (True → False)
-- br-sparkpaws.com: voltou ao estoque — Frostcore™ Cooling Couch Cover Dog Bed - Orb Green (False → True)
-- br-sparkpaws.com: voltou ao estoque — Conjunto de Coleira Tática para Cachorros - Cone de Neve (2"/5cm) (False → True)
-- br-sparkpaws.com: voltou ao estoque — Coleira Tática para Cachorros - Cone de Neve (2"/5cm) (False → True)
-- br-sparkpaws.com: voltou ao estoque — Moletom Humano de Veludo - Cone de Neve (False → True)
-- br-sparkpaws.com: voltou ao estoque — Daisy Human Hoodie - Green (False → True)
-- br-sparkpaws.com: voltou ao estoque — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (False → True)
-- br-sparkpaws.com: produto removido — Human Pajama Pants - Frosty Night (31.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Frosty Night (27.99 → )
-- br-sparkpaws.com: produto removido — Christmas Pajama Top - Winter Wonderland (29.99 → )
-- br-sparkpaws.com: produto removido — Human Pajama Top - Green and Red Plaid (27.99 → )
-- br-sparkpaws.com: produto removido — Christmas Pajama Pants - Mistletoe (28.99 → )
-- br-sparkpaws.com: produto removido — Christmas Pajama Top - Mistletoe (26.99 → )
-- pelsbarn.com: produto novo — Calming Chews ( → 49.0)
-- pelsbarn.com: produto removido — Calming Chews (39.0 → )
-- shopcao.com.br: preço mudou — PremieR Raças Específicas GoldeN Retriever Cães Adultos 12kg (277.9 → 279.9)
-- shopcao.com.br: preço mudou — Ração Golden Formula Mini Bits Para Cães Adultos De Pequeno Porte Sabor Frango E Arroz - 1Kg (23.9 → 25.9)
-- manuka4patas.com.br: produto novo — Comedouro Urban | Personalize o nome do seu Pet ( → 160.0)
-- manuka4patas.com.br: esgotou — KIT FIGO | Banho a Seco e Hidratação (True → False)
-- manuka4patas.com.br: produto removido — BANHO A SECO FIGO | Neutralizador de Odores (109.0 → )
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — Peitoral Grab & Go (False → True)
-- br-sparkpaws.com: esgotou — Daisy Human Hoodie - Green (True → False)
-- br-sparkpaws.com: voltou ao estoque — Moletom calmante de ansiedade Fluffdreams™ - Berrylicious (False → True)
-- akoldog.com.br: preço mudou — Kit 8 Tapete Higiênico 60×80 Branco Ultra Absorvente (899.0 → 959.0)
-- akoldog.com.br: preço mudou — Tapete Higiênico 60×80 Branco Ultra Absorvente (139.9 → 149.9)
+- br-sparkpaws.com: esgotou — SPARK Suéter para Cães de Fleece Macio com Zíper - (True → False)
+- br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Red (False → True)
 
 Produtos lançados nos últimos 30 dias: 27
 - pelsbarn.com | Essential Daily Multivitamin for Senior Dogs | R$/US$ 58.0 | https://pelsbarn.com/products/multivitamin-for-senior-dogs
@@ -147,4 +75,4 @@ Produtos lançados nos últimos 30 dias: 27
 - estilopata.com | Protetor de Orelha Pet | R$/US$ 99.9 | https://estilopata.com/products/protetor-de-orelha-para-cachorro
 - estilopata.com | Cortador de Unhas Pet com LED e Lixa | R$/US$ 119.0 | https://estilopata.com/products/cortador-de-unhas-pet
 
-Tipos de produto mais comuns nas lojas: sem tipo (1970), ração seca (373), vitaminas e suplementos (274), moletom e casaco (186), acessórios para animais de estimação (147), 0 (146), ração úmida (141), brinquedo (133), single (123), animais e produtos para animais de estimação (117), roupa (113), petiscos para cães (111), cama (110), antipulgas e carrapatos (104), medicamentos (86)
+Tipos de produto mais comuns nas lojas: sem tipo (1970), ração seca (372), vitaminas e suplementos (274), moletom e casaco (186), acessórios para animais de estimação (147), 0 (146), ração úmida (141), brinquedo (133), single (125), animais e produtos para animais de estimação (117), roupa (113), petiscos para cães (111), cama (110), antipulgas e carrapatos (104), medicamentos (86)
