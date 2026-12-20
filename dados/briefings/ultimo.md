@@ -1,69 +1,64 @@
-# Briefing de tendências — 2026-12-19
+# Briefing de tendências — 2026-12-20
 
-Gerado em 2026-12-18 21:49 (Brasília). Modelo: models/gemini-3.5-flash
+Gerado em 2026-12-19 21:00 (Brasília). Modelo: models/gemini-flash-latest
 
 ## Análise do estrategista
 
-**BRIEFING EXECUTIVO DE TENDÊNCIAS – HELION**  
+**Briefing de Inteligência de Mercado & Tendências**  
 **Para:** Diretor de Marketing  
-**De:** Estrategista de Tendências  
-**Assunto:** Oportunidades de Compra por Emoção e Tráfego (Instagram) com Base em Dados de Concorrentes
+**Foco:** Catálogo Helion (Pet & Casa | Tráfego Instagram | Dropshipping)
 
 ---
 
-### 1) 4 Tendências de Mercado Identificadas
+### 1. Tendências Identificadas nos Concorrentes
 
-1. **Vestuário Natalino e "Matching Look" (Tutor + Pet):**  
-   Alta rotatividade e esgotamento rápido de roupas de Natal e conjuntos combinados. A *br-sparkpaws.com* esgotou itens como *Dog Christmas Pajama - Santa and Rudolph*, *Christmas Pajama Pants*, *Human Pajama Top - Reindeers* e *Moletom Humano Xadrez Vermelho*. Reforçando a tendência natalina, a *casapetloja.com* lançou o *Gorro Pet Rena* e o *Vestido pet Biscoitinho*.
-2. **Brinquedos Interativos Tecnológicos e Saltitantes:**  
-   Forte volume de lançamentos focados em entretenimento autônomo. Exemplos: *Brinquedo Interativo Saltitante Little Monsters*, *Esquilinho em Movimento* e *Tartaruga* (*casapetloja.com*); *Tartaruga Pula-Pula* e *Bola Saltitante com LED* (*doggos.com.br*); e *Brinquedo Interativo com Movimento Automático* (*petsafi.com*).
-3. **Equipamentos de Proteção Veicular / Passeio:**  
-   Itens para viagem/carro apresentam alta demanda e ruptura de estoque. A *viupet.com.br* esgotou a *Capa Protetora Para Banco Pet*, enquanto a *petmagia.com.br* removeu do catálogo a *Capa Protetora de Porta para Carro Impermeável*.
-4. **Personalização e Estética na Alimentação:**  
-   Ganho de força em produtos esteticamente trabalhados para a rotina do pet, como os comedouros *Urban* e *Duna* (com opção de personalizar o nome) e *Placa com nome do Pet* na *manuka4patas.com.br*, além da *Tigela de Lamber com Bolinha* na *doggos.com.br*.
-
----
-
-### 2) 3 Ângulos de Conteúdo para Instagram (Tráfego Pago / Orgânico)
-
-* **Ângulo 1 (Emoção/Natal):** *"Pijama combinado: você e seu pet prontos para a foto de Natal."*  
-  *Foco:* Aproveitar o apelo estético dos pijamas e gorros natalinos (*br-sparkpaws.com* / *casapetloja.com*) para gerar desejo imediato de compra em conjunto (tutor + cão).
-* **Ângulo 2 (Solução para Tédio/Impulso):** *"Seu pet fica sozinho em casa? Conheça o brinquedo que pula e se move sozinho."*  
-  *Foco:* Demonstrar em vídeo (Reels/Ads) brinquedos saltitantes com LED ou movimento automático (*doggos.com.br* / *casapetloja.com* / *petsafi.com*) estimulando a compra por impulso.
-* **Ângulo 3 (Conveniência e Estresse Zero):** *"Chega de pelos e sujeira no banco do carro nas viagens de fim de ano."*  
-  *Foco:* Mostrar a praticidade da capa protetora de banco (*viupet.com.br*), atacando a dor de viagens em família com pets.
+1. **Vestuário Temático de Natal e "Pares Tutor-Pet" (Matchy-Matchy):**  
+   Forte tração de fim de ano com esgotamento rápido na *br-sparkpaws.com* de peças coordenadas (`Dog Christmas Pajama - Santa and Rudolph`, `Christmas Pajama Pants - Santa and Rudolph` e `Moletom Humano Xadrez Vermelho`). Concorrentes como *casapetloja.com* lançaram itens na mesma linha (`Gorro Pet Rena`, `Vestido pet Biscoitinho`) e a *topetudo.com* lançou o `Kit Especial de Natal Topad®`.
+2. **Brinquedos Interativos Saltitantes e de Movimento Autônomo:**  
+   Onda expressiva de lançamentos de brinquedos motorizados de ticket médio/alto na *casapetloja.com* (`Brinquedo Interativo Saltitante Little Monsters` a R$ 249,90, `Brinquedo Pet Esquilinho em Movimento` a R$ 249,90) e na *doggos.com.br* (`Brinquedo Tartaruga Pula-Pula` a R$ 267,00, `Brinquedo Bola Saltitante com LED` a R$ 97,00). Além disso, o `Laser Pet Interativo` esgotou na *viupet.com.br*.
+3. **Proteção de Casa e Carro (Estética + Funcionalidade):**  
+   Esgotamento de itens de proteção têxtil na *br-sparkpaws.com* (`Pet Couch Cover - Rustic Bohemian Green` e `Frostcore™ Cooling Couch Cover`) e na *viupet.com.br* (`Capa Protetora Para Banco Pet`), indicando forte procura por soluções que preservem estofados e veículos.
+4. **Customização / Personalização do Pet:**  
+   Lançamentos simultâneos na *manuka4patas.com.br* com foco exclusivo em personalização com o nome do animal (`Comedouro Urban`, `Comedouro Duna` por R$ 160,00 e `Placa com nome do Pet` por R$ 65,00).
 
 ---
 
-### 3) Produtos para Pesquisar Fornecedor Nacional (Dropshipping / Pronta-Entrega)
+### 2. Ângulos de Conteúdo para Instagram (Compra por Emoção)
 
-* **Brinquedos Interativos Saltitantes / com LED:** (Inspirado em lançamentos da *doggos.com.br* e *casapetloja.com* com preços de venda entre R$ 97,00 e R$ 267,00).
-* **Escova Secadora Pet 2 em 1 e Secadores:** (Lançados na *estilopata.com* a R$ 147,90 e caixa secadora na *velupet.com* a R$ 309,00).
-* **Capas Protetoras Veiculares Impermeáveis:** (Gargalo de estoque identificado na *viupet.com.br*).
-* **Kits Temáticos e Acessórios de Natal:** (Kits lançados pela *topetudo.com* a R$ 199,00 e gorros/roupas na *casapetloja.com*).
+* **Ângulo 1 (Família / Natal): "A foto de Natal perfeita com seu filho de 4 patas"**  
+  *Gancho:* Vídeo mostrando tutor e pet usando roupas/pijamas combinando para a ceia ou sessão de fotos de fim de ano. Apelo puramente visual e emocional.
+* **Ângulo 2 (Alívio da Culpa / Anti-tédio): "Como manter seu pet ocupado enquanto você trabalha"**  
+  *Gancho:* Demonstração dinâmica e divertida do brinquedo que pula/se move sozinho (estilo os bichinhos saltitantes e bolas LED). Enfatiza o alívio do tutor ao ver o pet gastando energia sem destruir a casa.
+* **Ângulo 3 (Dor Cotidiana / Estética do Lar): "Diga adeus aos pelos e sujeira no sofá sem perder a elegância da sala"**  
+  *Gancho:* Vídeo de "antes e depois" mostrando capas de sofá e mantas que protegem o estofado mantendo uma decoração bonita, eliminando a cara de improviso.
 
 ---
 
-### 4) Alertas Operacionais (Últimas 48h / Últimos 30 Dias)
+### 3. Produtos para Pesquisar Fornecedor no Brasil
 
-* **Preços Caindo (Oportunidade/Monitoramento):**
-  * *estilopata.com:* Protetor de Orelha Pet caiu de R$ 99,90 para R$ 89,00.
-  * *shopcao.com.br:* Ração Royal Canin Sterilised Gatos 1,5kg caiu de R$ 140,90 para R$ 134,90.
-* **Preços Subindo / Inflação de Estoque:**
-  * *shopcao.com.br:* Suplemento Quetin 10 subiu de R$ 118,90 para R$ 146,90. Aumentos também em itens de higiene/cuidados (*Otodermin* de R$ 47,90 para R$ 49,90; *Sabonete Dugs* de R$ 11,90 para R$ 15,90).
-* **Produtos Esgotados Recomendados para Acompanhamento:**
-  * Capa Protetora Para Banco Pet (*viupet.com.br*).
-  * Laser Pet Interativo (*viupet.com.br*).
-  * Coberta Calmante *Luxurious Calming Blanket* (*pelsbarn.com*).
-  * Coleiras táticas e moletons diversos (*br-sparkpaws.com*).
-* **Lançamentos Recentes Notáveis:**
-  * *Bolsa Canguru Pet Confort Hug* (R$ 199,90 na *casapetloja.com*).
-  * *Kit Especial de Natal Topad®* com tapetes e brinquedo (R$ 199,00 na *topetudo.com*).
-  * *Caixa Secadora para Pets* (R$ 309,00 na *velupet.com*).
+* **Capas Protetoras de Sofá e Capas de Banco de Carro:** Itens têxteis com alta rotatividade e esgotamento registrado (*viupet.com.br* e *br-sparkpaws.com*), viáveis de produzir ou encontrar com fabricantes têxteis locais.
+* **Comedouros e Placas com Nome Personalizável:** Demanda emocional forte validada por lançamentos na *manuka4patas.com.br*. Produção local viabiliza prazos curtos de entrega para itens gravados.
+* **Roupas e Acessórios Temáticos de Natal (Pet e Tutor):** Produtos sazonais com esgotamento imediato na *br-sparkpaws.com*; fornecedores de confecção nacional reduzem o risco de atraso de entrega pós-Natal.
+* **Brinquedos Interativos de Pelúcia Saltitantes/Motorizados:** Categoria dominante em lançamentos recentes (*casapetloja.com*, *doggos.com.br*).
+
+---
+
+### 4. Alertas de Mercado
+
+* **Preços Caindo (Monitorar margem e ofertas concorrentes):**
+  * *casapetloja.com:* `Mochila Transporte Pet Peig` teve redução significativa de **R$ 399,90 para R$ 299,90** (-R$ 100,00).
+  * *estilopata.com:* `Protetor de Orelha Pet` baixou de **R$ 99,90 para R$ 89,00**.
+  * *shopcao.com.br:* `Ração Royal Canin Sterilised 1,5kg` caiu de **R$ 140,90 para R$ 134,90**.
+* **Itens Esgotando / Volatilidade Extrema de Estoque:**
+  * Linha de vestuário e pijamas natalinos da *br-sparkpaws.com* esgotando poucas horas após entrar em estoque (`Dog Christmas Pajama - Santa and Rudolph` e `Dog Christmas Pajama - Frosty Night` voltaram e esgotaram na mesma janela).
+  * Cobertores calmantes (*pelsbarn.com* - `Luxurious Calming Blanket`) oscilando entre esgotado e reabastecido.
+  * Esgotamento de capas veiculares (*viupet.com.br*) e coleiras táticas (*br-sparkpaws.com*).
+* **Lançamentos Relevantes:**
+  * *velupet.com* lançou a `Caixa Secadora para Pets` (R$ 309,00) e *estilopata.com* lançou a `Escova Secadora Pet 2 em 1` (R$ 147,90), apontando interesse crescente em soluções caseiras de banho/secagem.
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 34
+Mudanças nas lojas (últimas 48h): 47
 - br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Neon (False → True)
 - br-sparkpaws.com: esgotou — Quilted Classic Winter Coats (True → False)
 - br-sparkpaws.com: voltou ao estoque — Dog Christmas Pajama - Santa and Rudolph (False → True)
@@ -98,6 +93,12 @@ Mudanças nas lojas (últimas 48h): 34
 - br-sparkpaws.com: esgotou — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (True → False)
 - viupet.com.br: esgotou — Laser Pet Interativo (True → False)
 - br-sparkpaws.com: esgotou — WarmShield Water-Resistant Jacket - Teal (True → False)
+- pelsbarn.com: voltou ao estoque — Luxurious Calming Blanket for a calm, safe, and relaxed feeling (False → True)
+- casapetloja.com: preço mudou — Mochila Transporte Pet Peig (399.9 → 299.9)
+- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Black (False → True)
+- br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Red (False → True)
+- petsafi.com: preço mudou — Fonte de Água com Filtro Silenciosa (114.9 → 132.9)
+- br-sparkpaws.com: esgotou — Knit Christmas Dog Sweater - Dasher Red (True → False)
 
 Produtos lançados nos últimos 30 dias: 22
 - pelsbarn.com | Essential Daily Multivitamin for Senior Dogs | R$/US$ 58.0 | https://pelsbarn.com/products/multivitamin-for-senior-dogs
@@ -123,4 +124,4 @@ Produtos lançados nos últimos 30 dias: 22
 - estilopata.com | Escova Secadora Pet 2 em 1 | R$/US$ 147.9 | https://estilopata.com/products/escova-secadora-pet-2-em-1
 - estilopata.com | Protetor de Orelha Pet | R$/US$ 89.0 | https://estilopata.com/products/protetor-de-orelha-para-cachorro
 
-Tipos de produto mais comuns nas lojas: sem tipo (1895), ração seca (626), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (147), 0 (146), roupa (144), ração medicamentosa (140), single (125), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
+Tipos de produto mais comuns nas lojas: sem tipo (1896), ração seca (626), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (147), 0 (146), roupa (144), ração medicamentosa (139), single (125), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
