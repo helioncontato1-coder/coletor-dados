@@ -1,4 +1,6 @@
 id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,tags,link
+15621951652223,Pelsbarn DrinkMore Water Fountain,Single,99.0,139.0,199.0,4,True,2026-04-01,Test_SKU,https://pelsbarn.com/products/pelsbarn-drinkmore-water-fountain
+16146310365567,Luxurious Sofa Bed,BOGO,99.0,149.0,249.0,3,False,2026-12-07,"bogo, collection-sofa-beds, hide-on-site, LSB",https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 16058838679935,Luxurious Cozy Car Bed · 2-pack (Beige),Single,99.0,154.0,,3,True,2026-11-03,,https://pelsbarn.com/products/luxurious-cozy-car-bed-2-pack-beige
 16058803650943,Pelsbarn Nest Set (Luxurious Pillow + Luxurious Calming Blanket),Bundle,39.0,137.7,,9,True,2026-11-03,,https://pelsbarn.com/products/pelsbarn-nest-set-luxurious-pillow-luxurious-calming-blanket
 15344425664895,Luxurious Sofa Bed,BOGO,99.0,159.0,265.0,12,True,2025-10-19,"bogo, collection-sofa-beds, hide-on-site, LSB",https://pelsbarn.com/products/luxurious-sofa-bed-bogo
