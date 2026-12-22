@@ -1,8 +1,6 @@
 id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,tags,link
 15621951652223,Pelsbarn DrinkMore Water Fountain,Single,99.0,139.0,199.0,4,True,2026-04-01,Test_SKU,https://pelsbarn.com/products/pelsbarn-drinkmore-water-fountain
 16146310365567,Luxurious Sofa Bed,BOGO,99.0,149.0,249.0,3,False,2026-12-07,"bogo, collection-sofa-beds, hide-on-site, LSB",https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
-16058838679935,Luxurious Cozy Car Bed · 2-pack (Beige),Single,99.0,154.0,,3,True,2026-11-03,,https://pelsbarn.com/products/luxurious-cozy-car-bed-2-pack-beige
-16058803650943,Pelsbarn Nest Set (Luxurious Pillow + Luxurious Calming Blanket),Bundle,39.0,137.7,,9,True,2026-11-03,,https://pelsbarn.com/products/pelsbarn-nest-set-luxurious-pillow-luxurious-calming-blanket
 15344425664895,Luxurious Sofa Bed,BOGO,99.0,159.0,265.0,12,True,2025-10-19,"bogo, collection-sofa-beds, hide-on-site, LSB",https://pelsbarn.com/products/luxurious-sofa-bed-bogo
 16064173801855,Calming Chews,Single,49.0,147.0,410.0,3,True,2026-11-05,shop-collection,https://pelsbarn.com/products/calming-chews
 16129506410879,Essential Daily Multivitamin for Senior Dogs,Single,58.0,58.0,,1,True,2026-12-03,"shop-collection, Test_SKU",https://pelsbarn.com/products/multivitamin-for-senior-dogs
@@ -42,7 +40,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 8887028318475,Luxurious Full Backseat Protector,Bundle,143.0,143.0,286.0,3,True,2024-11-04,"badge-black-friday-deal, badge-free-calming-blanket, collection-car-beds, collection-luxe, LCB, shop-collection",https://pelsbarn.com/products/luxurious-full-backseat-protector-free-calming-blanket
 14947826368895,Natural Flea & Tick Prevention Collar,Single,31.0,31.0,46.0,1,True,2025-02-19,,https://pelsbarn.com/products/natural-flea-tick-prevention-collar
 14865043194239,Dogs Live Longer - Digital Bundle,Bundle,40.0,40.0,,1,True,2024-11-27,,https://pelsbarn.com/products/dogs-live-longer-digital-bundle
-14858799251839,"Luxurious Calming Blanket for a calm, safe, and relaxed feeling",Single,45.0,45.0,76.0,3,True,2024-11-23,"Lux Blanket, Lux Collection",https://pelsbarn.com/products/luxury-calming-blanket-to-stay-warm-and-cozy
+14858799251839,"Luxurious Calming Blanket for a calm, safe, and relaxed feeling",Single,45.0,45.0,76.0,3,False,2024-11-23,"Lux Blanket, Lux Collection",https://pelsbarn.com/products/luxury-calming-blanket-to-stay-warm-and-cozy
 8895593480459,Foldable water and food bowl in 1 (brown),Single,7.0,7.0,12.0,1,True,2024-11-11,,https://pelsbarn.com/products/foldable-water-and-food-bowl-in-1-brown
 8745033072907,Travel Beach Bag,Single,34.0,34.0,48.0,1,True,2024-07-25,,https://pelsbarn.com/products/a-doggy-bag-for-humans-pelsbarn
 8235420320011,Protecting Car Bed 3.0,Single,79.0,149.0,249.0,6,True,2023-05-03,"badge-black-friday-deal, collection-car-beds, holiday, OCB, shop-collection",https://pelsbarn.com/products/protecting-car-bed
