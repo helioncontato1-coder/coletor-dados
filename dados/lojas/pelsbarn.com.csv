@@ -1,10 +1,10 @@
 id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,tags,link
-15621951652223,Pelsbarn DrinkMore Water Fountain,Single,99.0,139.0,199.0,4,True,2026-04-01,Test_SKU,https://pelsbarn.com/products/pelsbarn-drinkmore-water-fountain
+15621951652223,Pelsbarn DrinkMore Water Fountain,Single,99.0,139.0,199.0,4,True,2026-04-01,Test-SKU,https://pelsbarn.com/products/pelsbarn-drinkmore-water-fountain
 16146310365567,Luxurious Sofa Bed,BOGO,99.0,149.0,249.0,3,True,2026-12-07,"bogo, collection-sofa-beds, hide-on-site, LSB",https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 15344425664895,Luxurious Sofa Bed,BOGO,99.0,159.0,265.0,12,True,2025-10-19,"bogo, collection-sofa-beds, hide-on-site, LSB",https://pelsbarn.com/products/luxurious-sofa-bed-bogo
 16064173801855,Calming Chews,Single,49.0,147.0,410.0,3,True,2026-11-05,shop-collection,https://pelsbarn.com/products/calming-chews
-16129506410879,Essential Daily Multivitamin for Senior Dogs,Single,58.0,58.0,,1,True,2026-12-03,"shop-collection, Test_SKU",https://pelsbarn.com/products/multivitamin-for-senior-dogs
-15695871312255,Teddy Sofa Bed,Bundle,109.0,159.0,256.0,6,True,2026-05-28,"teddy-blanket-bundle, teddy-pillow-bundle, Test_SKU",https://pelsbarn.com/products/teddy-sofa-bed-bundle
+16129506410879,Essential Daily Multivitamin for Senior Dogs,Single,39.99,39.99,,1,True,2026-12-03,"shop-collection, Test-SKU",https://pelsbarn.com/products/multivitamin-for-senior-dogs
+15695871312255,Teddy Sofa Bed,Bundle,109.0,159.0,256.0,6,True,2026-05-28,"teddy-blanket-bundle, teddy-pillow-bundle, Test-SKU",https://pelsbarn.com/products/teddy-sofa-bed-bundle
 15695934488959,Pelsbarn Stairs,Single,49.0,49.0,70.0,2,True,2026-05-28,,https://pelsbarn.com/products/stairs
 16091704131967,Luxurious Blanket,Single,34.0,34.0,49.0,4,True,2026-11-18,shop-collection,https://pelsbarn.com/products/luxurious-blanket
 16091708195199,Luxurious Pillow,Single,29.0,29.0,41.0,4,True,2026-11-18,shop-collection,https://pelsbarn.com/products/luxe-pillow

@@ -214,7 +214,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7220961050701,Frasco Borrifador Pulverizador Leve - 500 ml,Borrifador,9.97,9.97,14.9,1,True,2024-05-27,,https://viupet.com.br/products/pulverizador-500ml-ref-99-1
 7220960821325,Brinquedo Para Pássaros Espelho Duplo,Brinquedo,47.25,47.25,0.0,1,True,2024-05-27,,https://viupet.com.br/products/bio-mix-espelho-duplo
 7220960755789,Bola Maciça - Rosa,Brinquedo,14.9,59.9,77.8,3,True,2024-05-27,,https://viupet.com.br/products/bola-borracha-macica-lisa-55mm-e-2
-7220960362573,Rasqueadeira Profissional Cabo em Madeira N.4,escova,17.9,17.9,26.99,1,False,2024-05-27,,https://viupet.com.br/products/rasqueadeira-cabo-mad-n-4
+7220960362573,Rasqueadeira Profissional Cabo em Madeira N.4,escova,17.9,17.9,26.99,1,True,2024-05-27,,https://viupet.com.br/products/rasqueadeira-cabo-mad-n-4
 7220959674445,Bio mix calcio grande c/18 unid,Ração,46.14,46.14,0.0,1,True,2024-05-27,,https://viupet.com.br/products/bio-mix-calcio-grande-c-18-unid
 7220959445069,Brinquedo Interativo e Comedouro Tapete de Lamber - Verde,,49.9,119.9,191.8,3,True,2024-05-27,,https://viupet.com.br/products/labirinto-peq-verde
 7220959281229,Escova Dupla Face Cabo Madeira Para Cães e Gato,escova,19.9,19.9,22.99,1,True,2024-05-27,,https://viupet.com.br/products/escova-dupla-face-cabo-mad
@@ -323,7 +323,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7220381876301,Bebedouro Portátil 350 ml Automático,Bebedouro,35.9,35.9,49.9,2,False,2024-05-27,,https://viupet.com.br/products/bebedouro-portatil-300ml-azul
 7220381352013,Rolo Tira Pelos Lavável,Rolo Tira Pelos,12.9,12.9,15.7,1,True,2024-05-27,,https://viupet.com.br/products/rolo-tira-pelo-lavavel
 7220380794957,Capa Protetora Para Banco Pet,,69.9,69.9,79.87,3,False,2024-05-27,,https://viupet.com.br/products/capa-protetora-pet-vermelha
-7220380139597,Brinquedo Pelúcia Flamingo Com Corda e Apito,Brinquedo,27.9,27.9,45.8,1,True,2024-05-27,,https://viupet.com.br/products/brinquedo-pelucia-flamingo
+7220380139597,Brinquedo Pelúcia Flamingo Com Corda e Apito,Brinquedo,27.9,27.9,45.8,1,False,2024-05-27,,https://viupet.com.br/products/brinquedo-pelucia-flamingo
 7220379877453,Brinquedo Cat Moinho Interativo Com Catnip,Brinquedo,34.9,34.9,55.9,2,False,2024-05-27,,https://viupet.com.br/products/cat-moinho-amarelo
 7220378828877,Kit 12 Brinquedos Borracha,,45.9,45.9,59.9,1,False,2024-05-27,,https://viupet.com.br/products/kit-12-brinquedos-borracha
 7220378501197,Kit 10 Brinquedos Pelúcia Pet,Brinquedo,82.9,82.9,131.5,1,False,2024-05-27,,https://viupet.com.br/products/10-brinquedo-pelucia-pet
