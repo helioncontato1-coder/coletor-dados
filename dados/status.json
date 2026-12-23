@@ -1,8 +1,8 @@
 {
  "lojas_shopify": {
-  "quando": "2026-12-22 17:57",
+  "quando": "2026-12-22 22:33",
   "pethonesty.com": "184 produtos, 0 mudanças",
-  "pelsbarn.com": "56 produtos, 1 mudanças",
+  "pelsbarn.com": "56 produtos, 0 mudanças",
   "bestfriendsbysheri.com": "62 produtos, 0 mudanças",
   "casapetloja.com": "1140 produtos, 0 mudanças",
   "petsafi.com": "31 produtos, 0 mudanças",
@@ -19,9 +19,9 @@
   "patinhafeliz.com.br": "322 produtos, 0 mudanças",
   "gouppet.com.br": "336 produtos, 0 mudanças",
   "revivamaispet.com": "114 produtos, 0 mudanças",
-  "shopcao.com.br": "2700 produtos, 1 mudanças",
-  "manuka4patas.com.br": "193 produtos, 1 mudanças",
-  "br-sparkpaws.com": "822 produtos, 5 mudanças",
+  "shopcao.com.br": "2700 produtos, 0 mudanças",
+  "manuka4patas.com.br": "193 produtos, 0 mudanças",
+  "br-sparkpaws.com": "822 produtos, 2 mudanças",
   "gatomaniacas.com.br": "71 produtos, 0 mudanças",
   "akoldog.com.br": "29 produtos, 0 mudanças",
   "viupet.com.br": "357 produtos, 0 mudanças",
@@ -33,7 +33,7 @@
   "zupetbrasil.com": "erro: <urlopen error [Errno -2] Name or service not known>"
  },
  "mercadolivre": {
-  "quando": "2026-12-22 17:57",
+  "quando": "2026-12-22 22:33",
   "cama canguru cachorro": "recusado HTTP 403"
  }
 }
