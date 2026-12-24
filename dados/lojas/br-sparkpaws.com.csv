@@ -107,7 +107,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 10613665759413,ThermoSonic Winter Jacket - Red,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-red
 10613665726645,ThermoSonic Winter Jacket - Black,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-black
 10613665693877,ThermoSonic Winter Jacket - Green,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-green
-10613665661109,ThermoSonic Winter Jacket - Brown,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-brown
+10613665661109,ThermoSonic Winter Jacket - Brown,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,True,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-brown
 10613665628341,ThermoSonic Winter Jacket - Blue,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-blue
 10613665595573,ThermoSonic Winter Jacket - Grey,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-grey
 10613665562805,ThermoSonic Winter Jacket - Magenta,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-magenta
@@ -385,7 +385,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 10328042668213,Essential Dog Hoodie - Crimson Red,Dog Hoodie,16.99,23.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_crimson_red
 10328042569909,Essential Dog Hoodie - Baby Blue,Dog Hoodie,15.99,22.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_baby_blue
 10328042274997,Essential Dog Hoodie - Blush Pink,Dog Hoodie,17.99,24.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_blush_pink
-10328042242229,Essential Dog Hoodie - Buttercream,Dog Hoodie,15.99,22.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_buttercream
+10328042242229,Essential Dog Hoodie - Buttercream,Dog Hoodie,15.99,22.99,50.0,8,False,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_buttercream
 10328042143925,Essential Dog Hoodie - Midnight Blue,Dog Hoodie,16.99,23.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_midnight_blue
 10328042111157,Essential Dog Hoodie - Lavender,Dog Hoodie,16.99,23.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_lavender
 10328041914549,Essential Dog Hoodie - Honey Dew,Dog Hoodie,16.99,23.99,50.0,8,True,2026-01-04,"2026, 2026Q1, Butter-Stretch, exclude_google",https://br-sparkpaws.com/products/essential_dog_hoodie_honey_dew
