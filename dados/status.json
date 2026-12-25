@@ -1,6 +1,6 @@
 {
  "lojas_shopify": {
-  "quando": "2026-12-24 22:32",
+  "quando": "2026-12-25 07:55",
   "pethonesty.com": "184 produtos, 0 mudanças",
   "pelsbarn.com": "56 produtos, 0 mudanças",
   "bestfriendsbysheri.com": "62 produtos, 0 mudanças",
@@ -33,7 +33,7 @@
   "zupetbrasil.com": "erro: <urlopen error [Errno -2] Name or service not known>"
  },
  "mercadolivre": {
-  "quando": "2026-12-24 22:32",
+  "quando": "2026-12-25 07:55",
   "cama canguru cachorro": "recusado HTTP 403"
  }
 }

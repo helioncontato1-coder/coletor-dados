@@ -107,7 +107,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 10613665759413,ThermoSonic Winter Jacket - Red,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-red
 10613665726645,ThermoSonic Winter Jacket - Black,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-black
 10613665693877,ThermoSonic Winter Jacket - Green,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-green
-10613665661109,ThermoSonic Winter Jacket - Brown,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,True,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-brown
+10613665661109,ThermoSonic Winter Jacket - Brown,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-brown
 10613665628341,ThermoSonic Winter Jacket - Blue,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-blue
 10613665595573,ThermoSonic Winter Jacket - Grey,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-grey
 10613665562805,ThermoSonic Winter Jacket - Magenta,ThermoSonic Winter Jacket,39.99,45.99,69.0,7,False,2026-09-25,"2026, __label:new, exclude_google",https://br-sparkpaws.com/products/thermosonic-winter-jacket-magenta
@@ -189,14 +189,14 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 10455936368821,Frostcore™ Cooling Mat - Waffle Ash Blue,Cooling Dog Mat,19.99,25.99,46.0,5,True,2026-06-03,"2026, 2026Q1, exclude_google",https://br-sparkpaws.com/products/frostcore-cooling-mat-waffle-ash-blue
 10455936663733,Frostcore™ Cooling Mat - Orb Green,Cooling Dog Mat,19.99,25.99,46.0,5,False,2026-06-03,"2026, 2026Q1, exclude_google",https://br-sparkpaws.com/products/frostcore-cooling-mat-orb-green
 10456006164661,365 All-Season Dog Shoe 4PC Set,365 Dog Shoes,33.99,33.99,40.0,64,True,2026-06-03,"2026, Multi, multi-listing, shoptok",https://br-sparkpaws.com/products/spark_paws_365_the_all_season_dog_shoes
-10455981588661,365 All-Season Dog Shoe 4PC Set - Green Brown,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-green-brown
-10455981555893,365 All-Season Dog Shoe 4PC Set - Blue,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-blue
-10455981523125,365 All-Season Dog Shoe 4PC Set - Purple,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-purple
-10455981424821,365 All-Season Dog Shoe 4PC Set - Teal,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-teal
-10455981359285,365 All-Season Dog Shoe 4PC Set - Pink,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-pink
-10455981228213,365 All-Season Dog Shoe 4PC Set - Green,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-green
-10455981195445,365 All-Season Dog Shoe 4PC Set - Grey,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-grey
-10455981129909,365 All-Season Dog Shoe 4PC Set - Black Orange,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,2026,https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-black-orange
+10455981588661,365 All-Season Dog Shoe 4PC Set - Green Brown,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-green-brown
+10455981555893,365 All-Season Dog Shoe 4PC Set - Blue,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-blue
+10455981523125,365 All-Season Dog Shoe 4PC Set - Purple,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-purple
+10455981424821,365 All-Season Dog Shoe 4PC Set - Teal,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-teal
+10455981359285,365 All-Season Dog Shoe 4PC Set - Pink,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-pink
+10455981228213,365 All-Season Dog Shoe 4PC Set - Green,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-green
+10455981195445,365 All-Season Dog Shoe 4PC Set - Grey,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-grey
+10455981129909,365 All-Season Dog Shoe 4PC Set - Black Orange,365 Dog Shoes,33.99,33.99,40.0,8,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/spark-paws-365-the-all-season-dog-shoes-black-orange
 10455931814069,Capa de chuva para cães Breatheshield™ -,Dog Raincoat,33.99,39.99,64.0,7,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/breatheshield-dog-raincoat-camo-grey
 10455931257013,Capa de chuva para cães Breatheshield™ -,Dog Raincoat,33.99,39.99,64.0,7,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/breatheshield-dog-raincoat-camo-lime
 10455930601653,Capa de chuva para cães Breatheshield™ -,Dog Raincoat,33.99,39.99,64.0,7,True,2026-06-03,"2026, exclude_google",https://br-sparkpaws.com/products/breatheshield-dog-raincoat-camo-teal
