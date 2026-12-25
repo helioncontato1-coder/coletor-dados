@@ -1,25 +1,10 @@
-# Briefing de tendências — 2026-12-24
+# Briefing de tendências — 2026-12-25
 
-Gerado em 2026-12-23 22:39 (Brasília). Modelo: sem IA (só números)
+Gerado em 2026-12-24 22:32 (Brasília). Modelo: sem IA (só números)
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 34
-- pelsbarn.com: voltou ao estoque — Luxurious Calming Blanket for a calm, safe, and relaxed feeling (False → True)
-- br-sparkpaws.com: voltou ao estoque — SPARK Suéter para Cães de Fleece Macio com Zíper - (False → True)
-- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Red (False → True)
-- br-sparkpaws.com: esgotou — ThermoSonic Winter Jacket - Green (True → False)
-- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coats (False → True)
-- pelsbarn.com: voltou ao estoque — Luxurious Sofa Bed (False → True)
-- shopcao.com.br: preço mudou — Biscoito Premier Pet Golden Cookie Banana Aveia e Mel para Cães Adultos - 350g (19.0 → 19.9)
-- manuka4patas.com.br: esgotou — KIT LAVANDA COMPLETO | Pele Normal (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coat - Red (True → False)
-- br-sparkpaws.com: esgotou — Quilted Classic Winter Coats (True → False)
-- br-sparkpaws.com: esgotou — PuffShield Winter Jacket - Blue (True → False)
-- br-sparkpaws.com: voltou ao estoque — Pet Couch Cover - Rustic Bohemian Green (False → True)
-- br-sparkpaws.com: voltou ao estoque — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (False → True)
-- br-sparkpaws.com: esgotou — ThermoSonic Winter Jacket - Red (True → False)
-- br-sparkpaws.com: esgotou — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (True → False)
+Mudanças nas lojas (últimas 48h): 26
 - br-sparkpaws.com: esgotou — Vintage Flower Human Hoodie - Light Grey (True → False)
 - br-sparkpaws.com: voltou ao estoque — Daisy Human Hoodie - Green (False → True)
 - viupet.com.br: esgotou — Colchonete Grande Preto 70x90 (True → False)
@@ -39,8 +24,15 @@ Mudanças nas lojas (últimas 48h): 34
 - br-sparkpaws.com: esgotou — Essential Dog Hoodie - Buttercream (True → False)
 - estilopata.com: produto removido — Tapete Gelado para Pets (90.0 → )
 - estilopata.com: produto removido — Jaqueta de Inverno Pet The Dog Face | Proteção & Estilo (149.9 → )
+- br-sparkpaws.com: esgotou — Daisy Human Hoodie - Green (True → False)
+- br-sparkpaws.com: voltou ao estoque — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (False → True)
+- estilopata.com: produto novo — Tapete Gelado para Cachorro e Gato ( → 139.0)
+- pethonesty.com: esgotou — Squeezables Calming Supplement for Cats, 40 Pouches (True → False)
+- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coats (False → True)
+- br-sparkpaws.com: esgotou — Unicorn Dog Hoodie (True → False)
+- br-sparkpaws.com: voltou ao estoque — Moletom Humano Xadrez Vermelho (False → True)
 
-Produtos lançados nos últimos 30 dias: 19
+Produtos lançados nos últimos 30 dias: 20
 - pelsbarn.com | Luxurious Sofa Bed | R$/US$ 99.0 | https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 - pelsbarn.com | Essential Daily Multivitamin for Senior Dogs | R$/US$ 39.99 | https://pelsbarn.com/products/multivitamin-for-senior-dogs
 - casapetloja.com | Brinquedo Pet Inteligente Bichinhos em Movimento Hoops | R$/US$ 199.9 | https://casapetloja.com/products/brinquedo-pet-bichinhos-em-movimento-hoops
@@ -58,7 +50,8 @@ Produtos lançados nos últimos 30 dias: 19
 - manuka4patas.com.br | Comedouro Duna | Personalize o nome do seu Pet | R$/US$ 160.0 | https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet
 - manuka4patas.com.br | Placa com nome do Pet | R$/US$ 65.0 | https://manuka4patas.com.br/products/placa-com-nome-do-pet
 - manuka4patas.com.br | MIMO Cortador de Biscoito | R$/US$ 0.0 | https://manuka4patas.com.br/products/mimo-cortador-de-biscoito
+- estilopata.com | Tapete Gelado para Cachorro e Gato | R$/US$ 139.0 | https://estilopata.com/products/tapete-gelado-para-pet-refrescante
 - estilopata.com | Escova Secadora Pet 2 em 1 | R$/US$ 147.9 | https://estilopata.com/products/escova-secadora-pet-2-em-1
 - estilopata.com | Protetor de Orelha Pet | R$/US$ 89.0 | https://estilopata.com/products/protetor-de-orelha-para-cachorro
 
-Tipos de produto mais comuns nas lojas: sem tipo (1896), ração seca (626), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (148), 0 (146), roupa (144), ração medicamentosa (139), single (124), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
+Tipos de produto mais comuns nas lojas: sem tipo (1897), ração seca (626), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (148), 0 (146), roupa (144), ração medicamentosa (139), single (124), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
