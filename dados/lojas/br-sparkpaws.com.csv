@@ -358,8 +358,8 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 10328511119541,PuffShield Winter Jacket - Brown,Puffer Winter Jacket,39.99,45.99,69.0,7,True,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_brown
 10328511086773,PuffShield Winter Jacket - Red,Puffer Winter Jacket,39.99,45.99,69.0,7,True,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_red
 10328511054005,PuffShield Winter Jacket - Black,Puffer Winter Jacket,39.99,45.99,69.0,7,True,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_black
-10328511021237,PuffShield Winter Jacket - Green,Puffer Winter Jacket,39.99,45.99,69.0,7,True,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_green
-10328510791861,PuffShield Winter Jacket - Blue,Puffer Winter Jacket,39.99,45.99,69.0,7,True,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_blue
+10328511021237,PuffShield Winter Jacket - Green,Puffer Winter Jacket,39.99,45.99,69.0,7,False,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_green
+10328510791861,PuffShield Winter Jacket - Blue,Puffer Winter Jacket,39.99,45.99,69.0,7,False,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_blue
 10328510726325,PuffShield Winter Jacket - Purple,Puffer Winter Jacket,39.99,45.99,69.0,7,True,2026-01-05,"2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/puffshield_winter_jacket_purple
 10328042045621,WarmShield Water-Resistant Jacket - Grey,Dog Winter Jacket Vest,32.99,38.99,69.0,7,True,2026-01-04,"2025Jackets, 2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/warmshield_water_resistant_jacket_grey
 10328041980085,WarmShield Water-Resistant Jacket - Teal,Dog Winter Jacket Vest,32.99,38.99,69.0,7,False,2026-01-04,"2025Jackets, 2026, 2026Q1, __label:new, exclude_google",https://br-sparkpaws.com/products/warmshield_water_resistant_jacket_teal
@@ -408,7 +408,7 @@ id,produto,tipo,preco_min,preco_max,preco_de_max,variantes,disponivel,criado_em,
 7919491383477,Pet Couch Cover - Inca Grey,Couch Cover,49.99,99.99,166.0,6,True,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/lines-couch-cover-grey
 7919491186869,Pet Couch Cover - Inca Beige,Couch Cover,49.99,99.99,166.0,6,True,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/lines-couch-cover-brown
 7919469691061,Pet Couch Cover - Willow Black,Couch Cover,49.99,99.99,166.0,6,True,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/willow-leaf-couch-cover
-7919453077685,Pet Couch Cover - Boho Beige,Couch Cover,49.99,99.99,166.0,6,True,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/bohemian-couch-cover-brown
+7919453077685,Pet Couch Cover - Boho Beige,Couch Cover,49.99,99.99,166.0,6,False,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/bohemian-couch-cover-brown
 7919452258485,Pet Couch Cover - Boho Grey,Couch Cover,49.99,99.99,166.0,6,False,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/bohemian-couch-cover-grey
 7919451406517,Pet Couch Cover - Boho Black,Couch Cover,49.99,99.99,166.0,6,True,2024-06-19,"2024, exclude_google, oos",https://br-sparkpaws.com/products/bohemian-couch-cover-black
 7999869518005,Pet Couch Covers,Couch Cover,49.99,99.99,166.0,84,True,2024-08-16,"2024, Multi, multi-listing, oos",https://br-sparkpaws.com/products/pet-proof-couch-covers
