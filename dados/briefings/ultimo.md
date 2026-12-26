@@ -1,29 +1,10 @@
-# Briefing de tendências — 2026-12-25
+# Briefing de tendências — 2026-12-26
 
-Gerado em 2026-12-24 22:32 (Brasília). Modelo: sem IA (só números)
+Gerado em 2026-12-25 22:29 (Brasília). Modelo: sem IA (só números)
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 26
-- br-sparkpaws.com: esgotou — Vintage Flower Human Hoodie - Light Grey (True → False)
-- br-sparkpaws.com: voltou ao estoque — Daisy Human Hoodie - Green (False → True)
-- viupet.com.br: esgotou — Colchonete Grande Preto 70x90 (True → False)
-- estilopata.com: produto novo — Portão de Segurança Pet e Bebê 68 a 84 cm – Sem Furo ( → 139.9)
-- pelsbarn.com: preço mudou — Essential Daily Multivitamin for Senior Dogs (58.0 → 39.99)
-- casapetloja.com: preço mudou — Mochila/Coleira Lateral com Elevação Étoile Pet (599.9 → 399.9)
-- casapetloja.com: preço mudou — Bolsa Pet Divertida Luv (249.9 → 229.9)
-- shopcao.com.br: preço mudou — Pipicat Campestre Areia Higiênica para Gatos - 4kg (22.9 → 24.9)
-- shopcao.com.br: preço mudou — Ração Nature Fórmula Super Premium Gatos Adultos (38.9 → 39.9)
-- shopcao.com.br: preço mudou — Adestrador Sanitário Coveli Pipi Dog - 20 mL (23.9 → 33.9)
-- shopcao.com.br: voltou ao estoque — Adestrador Sanitário Coveli Pipi Dog - 20 mL (False → True)
-- viupet.com.br: voltou ao estoque — Rasqueadeira Profissional Cabo em Madeira N.4 (False → True)
-- viupet.com.br: esgotou — Brinquedo Pelúcia Flamingo Com Corda e Apito (True → False)
-- pethonesty.com: voltou ao estoque — Squeezables Calming Supplement for Cats, 40 Pouches (False → True)
-- shopcao.com.br: preço mudou — Aplicador De Comprimidos Para Cães e Gatos (29.9 → 24.9)
-- br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Brown (False → True)
-- br-sparkpaws.com: esgotou — Essential Dog Hoodie - Buttercream (True → False)
-- estilopata.com: produto removido — Tapete Gelado para Pets (90.0 → )
-- estilopata.com: produto removido — Jaqueta de Inverno Pet The Dog Face | Proteção & Estilo (149.9 → )
+Mudanças nas lojas (últimas 48h): 49
 - br-sparkpaws.com: esgotou — Daisy Human Hoodie - Green (True → False)
 - br-sparkpaws.com: voltou ao estoque — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (False → True)
 - estilopata.com: produto novo — Tapete Gelado para Cachorro e Gato ( → 139.0)
@@ -31,10 +12,44 @@ Mudanças nas lojas (últimas 48h): 26
 - br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coats (False → True)
 - br-sparkpaws.com: esgotou — Unicorn Dog Hoodie (True → False)
 - br-sparkpaws.com: voltou ao estoque — Moletom Humano Xadrez Vermelho (False → True)
+- br-sparkpaws.com: esgotou — ThermoSonic Winter Jacket - Brown (True → False)
+- br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Grey (False → True)
+- br-sparkpaws.com: produto removido — Christmas Dog Hoodie - Candy Trees (16.99 → )
+- br-sparkpaws.com: produto removido — Christmas Dog Hoodie - Holiday Cheer (18.99 → )
+- br-sparkpaws.com: produto removido — Christmas Dog Hoodie - Gingerbread (20.99 → )
+- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Candy Trees Magenta (17.99 → )
+- br-sparkpaws.com: produto removido — Christmas Knit Dog Sweater - Gingerbread (19.99 → )
+- br-sparkpaws.com: produto removido — Knit Christmas Dog Sweater - Dasher Red (16.99 → )
+- br-sparkpaws.com: produto removido — Winter Christmas Wonderland Knit Dog Sweater (15.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Pants - Reindeers (31.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Top - Reindeers (29.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Reindeers (17.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Pants - Festive Patchwork (29.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Top - Festive Patchwork (29.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Festive Patchwork (15.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Pants - Polar Bear (29.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Top - Polar Bear (29.99 → )
+- br-sparkpaws.com: produto removido — Dog Pajama - Polar Bear (15.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Pants - Red Cheer (26.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Top - Red Cheer (26.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Red Cheer (15.99 → )
+- br-sparkpaws.com: produto removido — Christmas Pajama Pants - Winter Wonderland (31.99 → )
+- br-sparkpaws.com: produto removido — Human Pajama Pants - Green and Red Plaid (26.99 → )
+- br-sparkpaws.com: produto removido — Christmas Pajama Pants -  Santa and Rudolph (27.99 → )
+- br-sparkpaws.com: produto removido — Christmas Pajama Top -  Santa and Rudolph (27.99 → )
+- br-sparkpaws.com: produto removido — Christmas Pajama Pants - Gingerbread Man (37.99 → )
+- br-sparkpaws.com: produto removido — Christmas Pajama Top - Gingerbread Man (29.99 → )
+- br-sparkpaws.com: produto removido — Christmas Human Pajama Pants (26.99 → )
+- br-sparkpaws.com: produto removido — Christmas Human Pajama Top (26.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Frosty Night (18.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Candy Cane (22.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Santa and Rudolph (17.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Gingerbread Man (20.99 → )
 
 Produtos lançados nos últimos 30 dias: 20
 - pelsbarn.com | Luxurious Sofa Bed | R$/US$ 99.0 | https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 - pelsbarn.com | Essential Daily Multivitamin for Senior Dogs | R$/US$ 39.99 | https://pelsbarn.com/products/multivitamin-for-senior-dogs
+- casapetloja.com | Brinquedo Interativo Pet Pato Divertido – Simula Movimentos e Sons | R$/US$ 249.9 | https://casapetloja.com/products/brinquedo-interativo-pet-pato-divertido-simula-movimentos-e-sons
 - casapetloja.com | Brinquedo Pet Inteligente Bichinhos em Movimento Hoops | R$/US$ 199.9 | https://casapetloja.com/products/brinquedo-pet-bichinhos-em-movimento-hoops
 - casapetloja.com | Bolsa Canguru Pet Confort Hug | R$/US$ 199.9 | https://casapetloja.com/products/bolsa-canguru-pet-confort-hug
 - casapetloja.com | Brinquedo Interativo Saltitante Little Monsters | R$/US$ 249.9 | https://casapetloja.com/products/brinquedo-interativo-saltitante-little-monsters
@@ -49,9 +64,8 @@ Produtos lançados nos últimos 30 dias: 20
 - manuka4patas.com.br | Comedouro Urban | Personalize o nome do seu Pet | R$/US$ 160.0 | https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet-copia
 - manuka4patas.com.br | Comedouro Duna | Personalize o nome do seu Pet | R$/US$ 160.0 | https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet
 - manuka4patas.com.br | Placa com nome do Pet | R$/US$ 65.0 | https://manuka4patas.com.br/products/placa-com-nome-do-pet
-- manuka4patas.com.br | MIMO Cortador de Biscoito | R$/US$ 0.0 | https://manuka4patas.com.br/products/mimo-cortador-de-biscoito
 - estilopata.com | Tapete Gelado para Cachorro e Gato | R$/US$ 139.0 | https://estilopata.com/products/tapete-gelado-para-pet-refrescante
 - estilopata.com | Escova Secadora Pet 2 em 1 | R$/US$ 147.9 | https://estilopata.com/products/escova-secadora-pet-2-em-1
 - estilopata.com | Protetor de Orelha Pet | R$/US$ 89.0 | https://estilopata.com/products/protetor-de-orelha-para-cachorro
 
-Tipos de produto mais comuns nas lojas: sem tipo (1897), ração seca (626), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (148), 0 (146), roupa (144), ração medicamentosa (139), single (124), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
+Tipos de produto mais comuns nas lojas: sem tipo (1898), ração seca (626), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (148), 0 (146), roupa (144), ração medicamentosa (139), single (124), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
