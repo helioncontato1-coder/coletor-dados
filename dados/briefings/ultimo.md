@@ -1,17 +1,10 @@
-# Briefing de tendências — 2026-12-26
+# Briefing de tendências — 2026-12-27
 
-Gerado em 2026-12-25 22:29 (Brasília). Modelo: sem IA (só números)
+Gerado em 2026-12-26 21:58 (Brasília). Modelo: sem IA (só números)
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 49
-- br-sparkpaws.com: esgotou — Daisy Human Hoodie - Green (True → False)
-- br-sparkpaws.com: voltou ao estoque — Suéter de malha para cachorro com ursinho de pelúcia quebrado - Preto (False → True)
-- estilopata.com: produto novo — Tapete Gelado para Cachorro e Gato ( → 139.0)
-- pethonesty.com: esgotou — Squeezables Calming Supplement for Cats, 40 Pouches (True → False)
-- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coats (False → True)
-- br-sparkpaws.com: esgotou — Unicorn Dog Hoodie (True → False)
-- br-sparkpaws.com: voltou ao estoque — Moletom Humano Xadrez Vermelho (False → True)
+Mudanças nas lojas (últimas 48h): 56
 - br-sparkpaws.com: esgotou — ThermoSonic Winter Jacket - Brown (True → False)
 - br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Grey (False → True)
 - br-sparkpaws.com: produto removido — Christmas Dog Hoodie - Candy Trees (16.99 → )
@@ -45,11 +38,18 @@ Mudanças nas lojas (últimas 48h): 49
 - br-sparkpaws.com: produto removido — Dog Christmas Pajama - Candy Cane (22.99 → )
 - br-sparkpaws.com: produto removido — Dog Christmas Pajama - Santa and Rudolph (17.99 → )
 - br-sparkpaws.com: produto removido — Dog Christmas Pajama - Gingerbread Man (20.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Mistletoe (17.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajamas (15.99 → )
+- br-sparkpaws.com: produto removido — Dog Christmas Pajama - Winter Wonderland (19.99 → )
+- br-sparkpaws.com: produto removido — Pijama de Cachorro - Xadrez Verde e Vermelho (20.99 → )
+- casapetloja.com: produto novo — Brinquedo Interativo Pet Pato Divertido – Simula Movimentos e Sons ( → 249.9)
+- casapetloja.com: preço mudou — Caminha Pet Sofazinho (349.9 → 299.9)
+- br-sparkpaws.com: esgotou — PuffShield Winter Jacket - Green (True → False)
 
-Produtos lançados nos últimos 30 dias: 20
+Produtos lançados nos últimos 30 dias: 19
 - pelsbarn.com | Luxurious Sofa Bed | R$/US$ 99.0 | https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 - pelsbarn.com | Essential Daily Multivitamin for Senior Dogs | R$/US$ 39.99 | https://pelsbarn.com/products/multivitamin-for-senior-dogs
-- casapetloja.com | Brinquedo Interativo Pet Pato Divertido – Simula Movimentos e Sons | R$/US$ 249.9 | https://casapetloja.com/products/brinquedo-interativo-pet-pato-divertido-simula-movimentos-e-sons
+- casapetloja.com | Brinquedo Interativo Pet Pato Divertido – Simula Movimentos e Sons | R$/US$ 259.9 | https://casapetloja.com/products/brinquedo-interativo-pet-pato-divertido-simula-movimentos-e-sons
 - casapetloja.com | Brinquedo Pet Inteligente Bichinhos em Movimento Hoops | R$/US$ 199.9 | https://casapetloja.com/products/brinquedo-pet-bichinhos-em-movimento-hoops
 - casapetloja.com | Bolsa Canguru Pet Confort Hug | R$/US$ 199.9 | https://casapetloja.com/products/bolsa-canguru-pet-confort-hug
 - casapetloja.com | Brinquedo Interativo Saltitante Little Monsters | R$/US$ 249.9 | https://casapetloja.com/products/brinquedo-interativo-saltitante-little-monsters
@@ -63,7 +63,6 @@ Produtos lançados nos últimos 30 dias: 20
 - velupet.com | Caixa Secadora para Pets – Secagem Rápida e Sem Estresse para Gatos e Cães | R$/US$ 309.0 | https://velupet.com/products/caixa-secadora-pet
 - manuka4patas.com.br | Comedouro Urban | Personalize o nome do seu Pet | R$/US$ 160.0 | https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet-copia
 - manuka4patas.com.br | Comedouro Duna | Personalize o nome do seu Pet | R$/US$ 160.0 | https://manuka4patas.com.br/products/comedouro-duna-personalize-o-nome-do-seu-pet
-- manuka4patas.com.br | Placa com nome do Pet | R$/US$ 65.0 | https://manuka4patas.com.br/products/placa-com-nome-do-pet
 - estilopata.com | Tapete Gelado para Cachorro e Gato | R$/US$ 139.0 | https://estilopata.com/products/tapete-gelado-para-pet-refrescante
 - estilopata.com | Escova Secadora Pet 2 em 1 | R$/US$ 147.9 | https://estilopata.com/products/escova-secadora-pet-2-em-1
 - estilopata.com | Protetor de Orelha Pet | R$/US$ 89.0 | https://estilopata.com/products/protetor-de-orelha-para-cachorro
