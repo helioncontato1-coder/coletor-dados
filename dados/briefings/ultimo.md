@@ -1,24 +1,10 @@
-# Briefing de tendências — 2026-12-29
+# Briefing de tendências — 2026-12-30
 
-Gerado em 2026-12-29 00:51 (Brasília). Modelo: sem IA (só números)
+Gerado em 2026-12-29 23:02 (Brasília). Modelo: sem IA (só números)
 
 ## Números da coleta
 
-Mudanças nas lojas (últimas 48h): 88
-- doggos.com.br: preço mudou — Tapete Gelado para Pets (87.0 → 107.0)
-- br-sparkpaws.com: esgotou — Martingale Collar Set - Fuchsia Camo (True → False)
-- br-sparkpaws.com: esgotou — Leash and Poop Bag Holder Set - Fuchsia Camo (True → False)
-- br-sparkpaws.com: esgotou — Moletom Humano de Veludo - Vermelho e Preto (True → False)
-- casapetloja.com: preço mudou — Esteira Inflável Piscina Pet Chafariz (349.9 → 319.9)
-- br-sparkpaws.com: voltou ao estoque — Quilted Classic Winter Coat - Pink (False → True)
-- br-sparkpaws.com: voltou ao estoque — ThermoSonic Winter Jacket - Black (False → True)
-- br-sparkpaws.com: voltou ao estoque — PuffShield Winter Jacket - Green (False → True)
-- viupet.com.br: voltou ao estoque — Tapete Gelado 50x90 cm - Viu Pet (False → True)
-- viupet.com.br: voltou ao estoque — Tapete Gelado 40x50 cm (False → True)
-- viupet.com.br: esgotou — Brinquedo Vinil Para Cães Halteres Pata Osso 19 Cm (True → False)
-- casapetloja.com: preço mudou — Brinquedo Pet Esquilinho em Movimento (249.9 → 239.9)
-- casapetloja.com: preço mudou — Blusinha Pet Cissi (199.9 → 149.9)
-- br-sparkpaws.com: esgotou — ThermoSonic Winter Jacket - Black (True → False)
+Mudanças nas lojas (últimas 48h): 376
 - pelsbarn.com: esgotou — All-in-One Dog Walking Bag (True → False)
 - doggos.com.br: produto novo — Brinquedo Esquilo Pula-Pula de Pelúcia para Cães ( → 267.0)
 - doggos.com.br: preço mudou — Brinquedo João Bobo Colorido para Cães (77.0 → 97.0)
@@ -45,10 +31,24 @@ Mudanças nas lojas (últimas 48h): 88
 - br-sparkpaws.com: esgotou — Pet Couch Cover - Modern Mosaic Beige (True → False)
 - br-sparkpaws.com: esgotou — Dog Grooming Apron (True → False)
 - br-sparkpaws.com: esgotou — Cable Knit Dog Sweater - Pine Green (True → False)
+- br-sparkpaws.com: esgotou — Moletom Humano Xadrez Roxo (True → False)
+- viupet.com.br: esgotou — Resfriador De Lâminas Para Máquina de Tosa - 400 ml (True → False)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Green Brown (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Blue (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Purple (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Teal (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Pink (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Green (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Grey (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — 365 All-Season Dog Shoe 4PC Set - Black Orange (33.99 → 31.99)
+- br-sparkpaws.com: preço mudou — Jaquetas para cães Teddy Sherpa (23.99 → 19.99)
+- br-sparkpaws.com: preço mudou — Jaquetas para cães Teddy Sherpa (23.99 → 19.99)
+- br-sparkpaws.com: preço mudou — Jaquetas para cães Teddy Sherpa (23.99 → 19.99)
 
 Produtos lançados nos últimos 30 dias: 19
-- pelsbarn.com | Luxurious Sofa Bed | R$/US$ 99.0 | https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 - pelsbarn.com | Essential Daily Multivitamin for Senior Dogs | R$/US$ 39.99 | https://pelsbarn.com/products/multivitamin-for-senior-dogs
+- pelsbarn.com | Luxurious Sofa Bed | R$/US$ 99.0 | https://pelsbarn.com/products/luxurious-sofa-bed-forest-green
 - casapetloja.com | Brinquedo Interativo Pet Pato Divertido – Simula Movimentos e Sons | R$/US$ 259.9 | https://casapetloja.com/products/brinquedo-interativo-pet-pato-divertido-simula-movimentos-e-sons
 - casapetloja.com | Brinquedo Pet Inteligente Bichinhos em Movimento Hoops | R$/US$ 199.9 | https://casapetloja.com/products/brinquedo-pet-bichinhos-em-movimento-hoops
 - casapetloja.com | Bolsa Canguru Pet Confort Hug | R$/US$ 199.9 | https://casapetloja.com/products/bolsa-canguru-pet-confort-hug
@@ -67,4 +67,4 @@ Produtos lançados nos últimos 30 dias: 19
 - estilopata.com | Escova Secadora Pet 2 em 1 | R$/US$ 147.9 | https://estilopata.com/products/escova-secadora-pet-2-em-1
 - estilopata.com | Protetor de Orelha Pet | R$/US$ 89.0 | https://estilopata.com/products/protetor-de-orelha-para-cachorro
 
-Tipos de produto mais comuns nas lojas: sem tipo (1898), ração seca (625), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (149), 0 (146), roupa (144), ração medicamentosa (139), single (124), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
+Tipos de produto mais comuns nas lojas: sem tipo (1898), ração seca (625), moletom e casaco (186), suplemento (174), ração úmida (162), brinquedo (154), acessórios para animais de estimação (149), 0 (146), roupa (144), ração medicamentosa (138), single (124), cama (120), animais e produtos para animais de estimação (117), outros medicamentos (86), roupa para cães (80)
